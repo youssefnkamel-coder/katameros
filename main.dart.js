@@ -100468,7 +100468,7 @@ q.push(new A.kD(A.av(A.b([p,B.ag,o,n,B.al,A.vh(A.my(g.f?B.axt:A.F(A.n("Entrar",B
 q=A.av(q,B.S,f,B.cE,B.k)
 p=e.ax
 o=p.rx
-return new A.nT(new A.Fg(A.av(A.b([new A.KN(new A.df(new A.a7(0,1/0,s,1/0),q,f),!0,f),B.al,B.TE,B.aR,A.cC(A.F("Test -30-11-2026 A",f,f,f,f,f,A.al(f,f,(o==null?p.k3:o).ah(0.7),f,f,f,f,f,f,f,f,12,f,f,f,f,f,!0,f,0.5,f,f,f,f,f,f),f,f,f),f,f),B.aR,B.pw,B.c5,new A.zn(!1,f)],r),B.S,f,B.j,B.k),f),440,f,f)}}
+return new A.nT(new A.Fg(A.av(A.b([new A.KN(new A.df(new A.a7(0,1/0,s,1/0),q,f),!0,f),B.al,B.TE,B.aR,A.cC(A.F("Test -30-11-2026 B",f,f,f,f,f,A.al(f,f,(o==null?p.k3:o).ah(0.7),f,f,f,f,f,f,f,f,12,f,f,f,f,f,!0,f,0.5,f,f,f,f,f,f),f,f,f),f,f),B.aR,B.pw,B.c5,new A.zn(!1,f)],r),B.S,f,B.j,B.k),f),440,f,f)}}
 A.aS1.prototype={
 $0(){return this.a.w=A.n("Escribe tu usuario y tu contrase\xf1a.",B.f)},
 $S:0}
@@ -101940,7 +101940,7 @@ d=A.n("Santa Biblia",B.f)
 c=A.n("\xc1rabe y espa\xf1ol",B.f)
 b=$.b7e
 b=b==null||b.m(0,"biblia")
-b=A.b([new A.ll("book",g,f,new A.as_(a1),0,!e,a),new A.ll("scroll",d,c,new A.as0(a1),0,!b,a),new A.ll("scroll",A.n("Agpia",B.f),A.n("Las siete horas",B.f),new A.as1(a1),0,!A.yo("agpia"),a),new A.ll("chalice",A.n("Liturgias",B.f),A.n("Incienso, liturgias y fracciones",B.f),new A.as2(a1),0,!A.yo("liturgias"),a),new A.ll("dove",A.n("Servicios",B.f),A.n("Sacramentos y bendiciones",B.f),new A.as3(a1),0,!A.yo("sacramentos"),a),new A.ll("censer",A.n("Salmodia",B.f),A.n("V\xedsperas, medianoche y Kiahk",B.f),new A.as4(a1),0,!A.yo("tasbeha"),a),new A.ll("candle",A.n("Gu\xeda del di\xe1cono",B.f),A.n("Respuestas de las fiestas",B.f),new A.as5(a1),0,!A.yo("diacono"),a)],o)
+b=A.b([new A.ll("book",g,f,new A.as_(a1),0,!e,a),new A.ll("scroll",d,c,new A.as0(a1),0,!b,a),new A.ll("scroll",A.n("Agpia",B.f),A.n("Las siete horas",B.f),new A.as1(a1),0,!A.yo("agpia"),a),new A.ll("chalice",A.n("Liturgias",B.f),A.n("Incienso, liturgias y fracciones",B.f),new A.as2(a1),0,!A.yo("liturgias"),a),new A.ll("font",A.n("Servicios",B.f),A.n("Sacramentos y bendiciones",B.f),new A.as3(a1),0,!A.yo("sacramentos"),a),new A.ll("cymbals",A.n("Salmodia",B.f),A.n("V\xedsperas, medianoche y Kiahk",B.f),new A.as4(a1),0,!A.yo("tasbeha"),a),new A.ll("deacon-cross",A.n("Gu\xeda del di\xe1cono",B.f),A.n("Respuestas de las fiestas",B.f),new A.as5(a1),0,!A.yo("diacono"),a)],o)
 c=A.n("ABOUNA",B.f)
 if(k)m=a
 else{k=m.rx
@@ -103202,7 +103202,7 @@ a1.push(B.c5)
 a1.push(B.oN)
 a1.push(B.aR)
 a=q.rx
-a1.push(A.cC(A.F("La Palabra de Dios \xb7 Test -30-11-2026 A",e,e,e,e,e,A.al(e,e,a==null?q.k3:a,e,e,e,e,e,e,e,e,12.5,e,e,e,e,e,!0,e,e,e,e,e,e,e,e),e,e,e),e,e))
+a1.push(A.cC(A.F("La Palabra de Dios \xb7 Test -30-11-2026 B",e,e,e,e,e,A.al(e,e,a==null?q.k3:a,e,e,e,e,e,e,e,e,12.5,e,e,e,e,e,!0,e,e,e,e,e,e,e,e),e,e,e),e,e))
 a1.push(B.aR)
 a1.push(B.pw)
 return A.kO(A.b([new A.dG(new A.BG(c,b,e,e,e),760,e),new A.dG(new A.a8(B.dm,A.av(A.b7Y(a1),B.S,e,B.j,B.k),e),760,e)],a0),B.pG,e,B.a2,!1)},
@@ -135427,25 +135427,25 @@ B.bE=s([],t.m5)
 B.a3J=new A.cc("tasbeha-visperas","candle","Salmodia de V\xedsperas","\u062a\u0633\u0628\u062d\u0629 \u0639\u0634\u064a\u0629",B.bE,null,null)
 B.a3R=new A.cc("tasbeha-medianoche","candle","Salmodia de Medianoche","\u062a\u0633\u0628\u062d\u0629 \u0646\u0635\u0641 \u0627\u0644\u0644\u064a\u0644",B.bE,null,null)
 B.a4_=new A.cc("tasbeha-prima","candle","Salmodia de Prima","\u062a\u0633\u0628\u062d\u0629 \u0628\u0627\u0643\u0631",B.bE,null,null)
-B.a3P=new A.cc("tasbeha-kiahk","candle","Salmodia de Kiahk","\u062a\u0633\u0628\u062d\u0629 \u0643\u064a\u0647\u0643",B.bE,null,null)
-B.ab2=s([B.a3J,B.a3R,B.a4_,B.a3P],t.m5)
-B.a3L=new A.cc("tasbeha","censer","Salmodia","\u0627\u0644\u062a\u0633\u0628\u062d\u0629",B.ab2,null,null)
+B.a3O=new A.cc("tasbeha-kiahk","candle","Salmodia de Kiahk","\u062a\u0633\u0628\u062d\u0629 \u0643\u064a\u0647\u0643",B.bE,null,null)
+B.ab2=s([B.a3J,B.a3R,B.a4_,B.a3O],t.m5)
+B.a3P=new A.cc("tasbeha","cymbals","Salmodia","\u0627\u0644\u062a\u0633\u0628\u062d\u0629",B.ab2,null,null)
 B.a3U=new A.cc("lecturas","book","Leccionario","\u0627\u0644\u0642\u0637\u0645\u0627\u0631\u0633",B.bE,null,"/katameros")
 B.a3K=new A.cc("incense","censer","Incienso de V\xedsperas y Prima","\u0631\u0641\u0639 \u0628\u062e\u0648\u0631 \u0639\u0634\u064a\u0629 \u0648\u0628\u0627\u0643\u0631",B.bE,"incense",null)
 B.a3Z=new A.cc("basil","chalice","Liturgia de San Basilio","\u0627\u0644\u0642\u062f\u0627\u0633 \u0627\u0644\u0628\u0627\u0633\u064a\u0644\u064a",B.bE,"basil",null)
 B.a3Q=new A.cc("gregorio","chalice","Liturgia de San Gregorio","\u0627\u0644\u0642\u062f\u0627\u0633 \u0627\u0644\u063a\u0631\u064a\u063a\u0648\u0631\u064a",B.bE,"gregorio",null)
-B.a3N=new A.cc("cirilo","chalice","Liturgia de San Cirilo","\u0627\u0644\u0642\u062f\u0627\u0633 \u0627\u0644\u0643\u064a\u0631\u0644\u0633\u064a",B.bE,"cirilo",null)
-B.a3M=new A.cc("fractions","candle","Fracciones del a\xf1o","\u0627\u0644\u0642\u0633\u0645\u0629",B.bE,"fractions",null)
-B.acY=s([B.a3K,B.a3Z,B.a3Q,B.a3N,B.a3M],t.m5)
+B.a3M=new A.cc("cirilo","chalice","Liturgia de San Cirilo","\u0627\u0644\u0642\u062f\u0627\u0633 \u0627\u0644\u0643\u064a\u0631\u0644\u0633\u064a",B.bE,"cirilo",null)
+B.a3L=new A.cc("fractions","candle","Fracciones del a\xf1o","\u0627\u0644\u0642\u0633\u0645\u0629",B.bE,"fractions",null)
+B.acY=s([B.a3K,B.a3Z,B.a3Q,B.a3M,B.a3L],t.m5)
 B.a3V=new A.cc("liturgias","chalice","Liturgias","\u0627\u0644\u0642\u062f\u0627\u0633\u0627\u062a",B.acY,null,null)
-B.a3O=new A.cc("bendicion-casa","church","Bendici\xf3n de la casa","\u062a\u0628\u0631\u064a\u0643 \u0627\u0644\u0645\u0646\u0627\u0632\u0644",B.bE,"bendicion-casa",null)
+B.a3N=new A.cc("bendicion-casa","church","Bendici\xf3n de la casa","\u062a\u0628\u0631\u064a\u0643 \u0627\u0644\u0645\u0646\u0627\u0632\u0644",B.bE,"bendicion-casa",null)
 B.a3S=new A.cc("hamim","dove","Oraci\xf3n del Primer Ba\xf1o","\u0635\u0644\u0627\u0629 \u0627\u0644\u062d\u0645\u064a\u0645",B.bE,"hamim",null)
 B.a3I=new A.cc("bautismo","dove","Bautismo","\u0627\u0644\u0645\u0639\u0645\u0648\u062f\u064a\u0629",B.bE,null,null)
 B.a3Y=new A.cc("matrimonio","candle","Matrimonio","\u0627\u0644\u0632\u0648\u0627\u062c (\u0627\u0644\u0625\u0643\u0644\u064a\u0644)",B.bE,"boda",null)
 B.a3X=new A.cc("compromiso","candle","Compromiso","\u0627\u0644\u062e\u0637\u0648\u0628\u0629",B.bE,"compromiso",null)
 B.a3T=new A.cc("uncion","candle","Unci\xf3n de los enfermos","\u0645\u0633\u062d\u0629 \u0627\u0644\u0645\u0631\u0636\u0649",B.bE,null,null)
-B.a6G=s([B.a3O,B.a3S,B.a3I,B.a3Y,B.a3X,B.a3T],t.m5)
-B.a3W=new A.cc("sacramentos","dove","Servicios","\u0627\u0644\u062e\u062f\u0645\u0627\u062a",B.a6G,null,null)
+B.a6G=s([B.a3N,B.a3S,B.a3I,B.a3Y,B.a3X,B.a3T],t.m5)
+B.a3W=new A.cc("sacramentos","font","Servicios","\u0627\u0644\u062e\u062f\u0645\u0627\u062a",B.a6G,null,null)
 B.io=new A.cd(1/0,1/0,null,null)
 B.a40=new A.HV(0,0,B.io,null)
 B.xr=new A.HX(0,"opportunity")
@@ -138389,14 +138389,14 @@ B.a2U=new A.r7(2,"webp")
 B.a2V=new A.r7(3,"gif")
 B.a2W=new A.r7(4,"bmp")
 B.aiF=new A.aa(B.ajD,[B.a2T,B.xg,B.xg,B.a2U,B.a2V,B.a2W],A.ad("aa<h,r7>"))
-B.ajq={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
+B.ajr={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
 B.qM=s(["Noto Sans TC"],t.s)
 B.aar=s(["Noto Sans HK","Noto Sans TC"],t.s)
 B.a5C=s(["Noto Sans JP"],t.s)
 B.a4H=s(["Noto Sans KR"],t.s)
 B.A5=s(["Noto Sans SC"],t.s)
 B.aeG=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.mP=new A.aa(B.ajq,[B.qM,B.qM,B.qM,B.aar,B.a5C,B.a4H,B.A5,B.A5,B.aeG],t.AH)
+B.mP=new A.aa(B.ajr,[B.qM,B.qM,B.qM,B.aar,B.a5C,B.a4H,B.A5,B.A5,B.aeG],t.AH)
 B.aiH=new A.ck([B.km,-7,B.ir,1,B.nT,7,B.hc,-1],A.ad("ck<pS,o>"))
 B.ajn={matrix:0,translate:1,scale:2,rotate:3,skewX:4,skewY:5}
 B.aiI=new A.aa(B.ajn,[A.bzA(),A.bzF(),A.bzC(),A.bzB(),A.bzD(),A.bzE()],A.ad("aa<h,lt(Q<S>,lt)>"))
@@ -139082,8 +139082,8 @@ B.u=new A.KE(0,"none")
 B.rR=new A.KE(1,"valid")
 B.rS=new A.KE(2,"invalid")
 B.avP=new A.t5(null,null)
-B.ajp={mailto:0,tel:1,sms:2}
-B.avQ=new A.dD(B.ajp,3,t.fF)
+B.ajq={mailto:0,tel:1,sms:2}
+B.avQ=new A.dD(B.ajq,3,t.fF)
 B.rT=new A.fG([B.dd,B.mZ,B.rk],A.ad("fG<pc>"))
 B.aje={"Noto Sans HK 0":0,"Noto Sans HK 1":1,"Noto Sans HK 2":2,"Noto Sans HK 3":3,"Noto Sans HK 4":4,"Noto Sans HK 5":5,"Noto Sans HK 6":6,"Noto Sans HK 7":7,"Noto Sans HK 8":8,"Noto Sans HK 9":9,"Noto Sans HK 10":10,"Noto Sans HK 11":11,"Noto Sans HK 12":12,"Noto Sans HK 13":13,"Noto Sans HK 14":14,"Noto Sans HK 15":15,"Noto Sans HK 16":16,"Noto Sans HK 17":17,"Noto Sans HK 18":18,"Noto Sans HK 19":19,"Noto Sans HK 20":20,"Noto Sans HK 21":21,"Noto Sans HK 22":22,"Noto Sans HK 23":23,"Noto Sans HK 24":24,"Noto Sans HK 25":25,"Noto Sans HK 26":26,"Noto Sans HK 27":27,"Noto Sans HK 28":28,"Noto Sans HK 29":29,"Noto Sans HK 30":30,"Noto Sans HK 31":31,"Noto Sans HK 32":32,"Noto Sans HK 33":33,"Noto Sans HK 34":34,"Noto Sans HK 35":35,"Noto Sans HK 36":36,"Noto Sans HK 37":37,"Noto Sans HK 38":38,"Noto Sans HK 39":39,"Noto Sans HK 40":40,"Noto Sans HK 41":41,"Noto Sans HK 42":42,"Noto Sans HK 43":43,"Noto Sans HK 44":44,"Noto Sans HK 45":45,"Noto Sans HK 46":46,"Noto Sans HK 47":47,"Noto Sans HK 48":48,"Noto Sans HK 49":49,"Noto Sans HK 50":50,"Noto Sans HK 51":51,"Noto Sans HK 52":52,"Noto Sans HK 53":53,"Noto Sans HK 54":54,"Noto Sans HK 55":55,"Noto Sans HK 56":56,"Noto Sans HK 57":57,"Noto Sans HK 58":58,"Noto Sans HK 59":59,"Noto Sans HK 60":60,"Noto Sans HK 61":61,"Noto Sans HK 62":62,"Noto Sans HK 63":63,"Noto Sans HK 64":64,"Noto Sans HK 65":65,"Noto Sans HK 66":66,"Noto Sans HK 67":67,"Noto Sans HK 68":68,"Noto Sans HK 69":69,"Noto Sans HK 70":70,"Noto Sans HK 71":71,"Noto Sans HK 72":72,"Noto Sans HK 73":73,"Noto Sans HK 74":74,"Noto Sans HK 75":75,"Noto Sans HK 76":76,"Noto Sans HK 77":77,"Noto Sans HK 78":78,"Noto Sans HK 79":79,"Noto Sans HK 80":80,"Noto Sans HK 81":81,"Noto Sans HK 82":82,"Noto Sans HK 83":83,"Noto Sans HK 84":84,"Noto Sans HK 85":85,"Noto Sans HK 86":86,"Noto Sans HK 87":87,"Noto Sans HK 88":88,"Noto Sans HK 89":89,"Noto Sans HK 90":90,"Noto Sans HK 91":91,"Noto Sans HK 92":92,"Noto Sans HK 93":93,"Noto Sans HK 94":94,"Noto Sans HK 95":95,"Noto Sans HK 96":96,"Noto Sans HK 97":97,"Noto Sans HK 98":98,"Noto Sans HK 99":99,"Noto Sans HK 100":100,"Noto Sans HK 101":101,"Noto Sans HK 102":102,"Noto Sans HK 103":103,"Noto Sans HK 104":104,"Noto Sans HK 105":105,"Noto Sans HK 106":106,"Noto Sans HK 107":107,"Noto Sans HK 108":108}
 B.avR=new A.dD(B.aje,109,t.fF)
@@ -139110,8 +139110,8 @@ B.c=new A.dD(B.c3,0,t.fF)
 B.aw0=new A.dD(B.c3,0,A.ad("dD<ic>"))
 B.bF=new A.dD(B.c3,0,A.ad("dD<cs>"))
 B.aw_=new A.dD(B.c3,0,A.ad("dD<0&>"))
-B.ajr={"Noto Sans SC 0":0,"Noto Sans SC 1":1,"Noto Sans SC 2":2,"Noto Sans SC 3":3,"Noto Sans SC 4":4,"Noto Sans SC 5":5,"Noto Sans SC 6":6,"Noto Sans SC 7":7,"Noto Sans SC 8":8,"Noto Sans SC 9":9,"Noto Sans SC 10":10,"Noto Sans SC 11":11,"Noto Sans SC 12":12,"Noto Sans SC 13":13,"Noto Sans SC 14":14,"Noto Sans SC 15":15,"Noto Sans SC 16":16,"Noto Sans SC 17":17,"Noto Sans SC 18":18,"Noto Sans SC 19":19,"Noto Sans SC 20":20,"Noto Sans SC 21":21,"Noto Sans SC 22":22,"Noto Sans SC 23":23,"Noto Sans SC 24":24,"Noto Sans SC 25":25,"Noto Sans SC 26":26,"Noto Sans SC 27":27,"Noto Sans SC 28":28,"Noto Sans SC 29":29,"Noto Sans SC 30":30,"Noto Sans SC 31":31,"Noto Sans SC 32":32,"Noto Sans SC 33":33,"Noto Sans SC 34":34,"Noto Sans SC 35":35,"Noto Sans SC 36":36,"Noto Sans SC 37":37,"Noto Sans SC 38":38,"Noto Sans SC 39":39,"Noto Sans SC 40":40,"Noto Sans SC 41":41,"Noto Sans SC 42":42,"Noto Sans SC 43":43,"Noto Sans SC 44":44,"Noto Sans SC 45":45,"Noto Sans SC 46":46,"Noto Sans SC 47":47,"Noto Sans SC 48":48,"Noto Sans SC 49":49,"Noto Sans SC 50":50,"Noto Sans SC 51":51,"Noto Sans SC 52":52,"Noto Sans SC 53":53,"Noto Sans SC 54":54,"Noto Sans SC 55":55,"Noto Sans SC 56":56,"Noto Sans SC 57":57,"Noto Sans SC 58":58,"Noto Sans SC 59":59,"Noto Sans SC 60":60,"Noto Sans SC 61":61,"Noto Sans SC 62":62,"Noto Sans SC 63":63,"Noto Sans SC 64":64,"Noto Sans SC 65":65,"Noto Sans SC 66":66,"Noto Sans SC 67":67,"Noto Sans SC 68":68,"Noto Sans SC 69":69,"Noto Sans SC 70":70,"Noto Sans SC 71":71,"Noto Sans SC 72":72,"Noto Sans SC 73":73,"Noto Sans SC 74":74,"Noto Sans SC 75":75,"Noto Sans SC 76":76,"Noto Sans SC 77":77,"Noto Sans SC 78":78,"Noto Sans SC 79":79,"Noto Sans SC 80":80,"Noto Sans SC 81":81,"Noto Sans SC 82":82,"Noto Sans SC 83":83,"Noto Sans SC 84":84,"Noto Sans SC 85":85,"Noto Sans SC 86":86,"Noto Sans SC 87":87,"Noto Sans SC 88":88,"Noto Sans SC 89":89,"Noto Sans SC 90":90,"Noto Sans SC 91":91,"Noto Sans SC 92":92,"Noto Sans SC 93":93,"Noto Sans SC 94":94,"Noto Sans SC 95":95,"Noto Sans SC 96":96,"Noto Sans SC 97":97,"Noto Sans SC 98":98,"Noto Sans SC 99":99,"Noto Sans SC 100":100}
-B.aw3=new A.dD(B.ajr,101,t.fF)
+B.ajs={"Noto Sans SC 0":0,"Noto Sans SC 1":1,"Noto Sans SC 2":2,"Noto Sans SC 3":3,"Noto Sans SC 4":4,"Noto Sans SC 5":5,"Noto Sans SC 6":6,"Noto Sans SC 7":7,"Noto Sans SC 8":8,"Noto Sans SC 9":9,"Noto Sans SC 10":10,"Noto Sans SC 11":11,"Noto Sans SC 12":12,"Noto Sans SC 13":13,"Noto Sans SC 14":14,"Noto Sans SC 15":15,"Noto Sans SC 16":16,"Noto Sans SC 17":17,"Noto Sans SC 18":18,"Noto Sans SC 19":19,"Noto Sans SC 20":20,"Noto Sans SC 21":21,"Noto Sans SC 22":22,"Noto Sans SC 23":23,"Noto Sans SC 24":24,"Noto Sans SC 25":25,"Noto Sans SC 26":26,"Noto Sans SC 27":27,"Noto Sans SC 28":28,"Noto Sans SC 29":29,"Noto Sans SC 30":30,"Noto Sans SC 31":31,"Noto Sans SC 32":32,"Noto Sans SC 33":33,"Noto Sans SC 34":34,"Noto Sans SC 35":35,"Noto Sans SC 36":36,"Noto Sans SC 37":37,"Noto Sans SC 38":38,"Noto Sans SC 39":39,"Noto Sans SC 40":40,"Noto Sans SC 41":41,"Noto Sans SC 42":42,"Noto Sans SC 43":43,"Noto Sans SC 44":44,"Noto Sans SC 45":45,"Noto Sans SC 46":46,"Noto Sans SC 47":47,"Noto Sans SC 48":48,"Noto Sans SC 49":49,"Noto Sans SC 50":50,"Noto Sans SC 51":51,"Noto Sans SC 52":52,"Noto Sans SC 53":53,"Noto Sans SC 54":54,"Noto Sans SC 55":55,"Noto Sans SC 56":56,"Noto Sans SC 57":57,"Noto Sans SC 58":58,"Noto Sans SC 59":59,"Noto Sans SC 60":60,"Noto Sans SC 61":61,"Noto Sans SC 62":62,"Noto Sans SC 63":63,"Noto Sans SC 64":64,"Noto Sans SC 65":65,"Noto Sans SC 66":66,"Noto Sans SC 67":67,"Noto Sans SC 68":68,"Noto Sans SC 69":69,"Noto Sans SC 70":70,"Noto Sans SC 71":71,"Noto Sans SC 72":72,"Noto Sans SC 73":73,"Noto Sans SC 74":74,"Noto Sans SC 75":75,"Noto Sans SC 76":76,"Noto Sans SC 77":77,"Noto Sans SC 78":78,"Noto Sans SC 79":79,"Noto Sans SC 80":80,"Noto Sans SC 81":81,"Noto Sans SC 82":82,"Noto Sans SC 83":83,"Noto Sans SC 84":84,"Noto Sans SC 85":85,"Noto Sans SC 86":86,"Noto Sans SC 87":87,"Noto Sans SC 88":88,"Noto Sans SC 89":89,"Noto Sans SC 90":90,"Noto Sans SC 91":91,"Noto Sans SC 92":92,"Noto Sans SC 93":93,"Noto Sans SC 94":94,"Noto Sans SC 95":95,"Noto Sans SC 96":96,"Noto Sans SC 97":97,"Noto Sans SC 98":98,"Noto Sans SC 99":99,"Noto Sans SC 100":100}
+B.aw3=new A.dD(B.ajs,101,t.fF)
 B.C=new A.cs(1,"focused")
 B.A=new A.cs(0,"hovered")
 B.F=new A.cs(2,"pressed")
@@ -139121,11 +139121,11 @@ B.ajC={"Noto Sans KR 0":0,"Noto Sans KR 1":1,"Noto Sans KR 2":2,"Noto Sans KR 3"
 B.aw6=new A.dD(B.ajC,124,t.fF)
 B.ajf={click:0,touchstart:1,touchend:2,pointerdown:3,pointermove:4,pointerup:5}
 B.aw7=new A.dD(B.ajf,6,t.fF)
-B.ajs={book:0,censer:1,chalice:2,candle:3,church:4,settings:5,shield:6,scroll:7,letter:8,dove:9}
-B.il=new A.dD(B.ajs,10,t.fF)
 B.avJ=new A.ib(8,"row")
 B.aw8=new A.fG([B.avJ,B.rP],A.ad("fG<ib>"))
 B.NC=new A.fG([B.b6,B.cd,B.dY,B.co,B.cU],t.Lu)
+B.ajp={book:0,censer:1,chalice:2,candle:3,church:4,settings:5,shield:6,scroll:7,letter:8,dove:9,font:10,cymbals:11,"deacon-cross":12}
+B.il=new A.dD(B.ajp,13,t.fF)
 B.ajg={"Noto Sans TC 0":0,"Noto Sans TC 1":1,"Noto Sans TC 2":2,"Noto Sans TC 3":3,"Noto Sans TC 4":4,"Noto Sans TC 5":5,"Noto Sans TC 6":6,"Noto Sans TC 7":7,"Noto Sans TC 8":8,"Noto Sans TC 9":9,"Noto Sans TC 10":10,"Noto Sans TC 11":11,"Noto Sans TC 12":12,"Noto Sans TC 13":13,"Noto Sans TC 14":14,"Noto Sans TC 15":15,"Noto Sans TC 16":16,"Noto Sans TC 17":17,"Noto Sans TC 18":18,"Noto Sans TC 19":19,"Noto Sans TC 20":20,"Noto Sans TC 21":21,"Noto Sans TC 22":22,"Noto Sans TC 23":23,"Noto Sans TC 24":24,"Noto Sans TC 25":25,"Noto Sans TC 26":26,"Noto Sans TC 27":27,"Noto Sans TC 28":28,"Noto Sans TC 29":29,"Noto Sans TC 30":30,"Noto Sans TC 31":31,"Noto Sans TC 32":32,"Noto Sans TC 33":33,"Noto Sans TC 34":34,"Noto Sans TC 35":35,"Noto Sans TC 36":36,"Noto Sans TC 37":37,"Noto Sans TC 38":38,"Noto Sans TC 39":39,"Noto Sans TC 40":40,"Noto Sans TC 41":41,"Noto Sans TC 42":42,"Noto Sans TC 43":43,"Noto Sans TC 44":44,"Noto Sans TC 45":45,"Noto Sans TC 46":46,"Noto Sans TC 47":47,"Noto Sans TC 48":48,"Noto Sans TC 49":49,"Noto Sans TC 50":50,"Noto Sans TC 51":51,"Noto Sans TC 52":52,"Noto Sans TC 53":53,"Noto Sans TC 54":54,"Noto Sans TC 55":55,"Noto Sans TC 56":56,"Noto Sans TC 57":57,"Noto Sans TC 58":58,"Noto Sans TC 59":59,"Noto Sans TC 60":60,"Noto Sans TC 61":61,"Noto Sans TC 62":62,"Noto Sans TC 63":63,"Noto Sans TC 64":64,"Noto Sans TC 65":65,"Noto Sans TC 66":66,"Noto Sans TC 67":67,"Noto Sans TC 68":68,"Noto Sans TC 69":69,"Noto Sans TC 70":70,"Noto Sans TC 71":71,"Noto Sans TC 72":72,"Noto Sans TC 73":73,"Noto Sans TC 74":74,"Noto Sans TC 75":75,"Noto Sans TC 76":76,"Noto Sans TC 77":77,"Noto Sans TC 78":78,"Noto Sans TC 79":79,"Noto Sans TC 80":80,"Noto Sans TC 81":81,"Noto Sans TC 82":82,"Noto Sans TC 83":83,"Noto Sans TC 84":84,"Noto Sans TC 85":85,"Noto Sans TC 86":86,"Noto Sans TC 87":87,"Noto Sans TC 88":88,"Noto Sans TC 89":89,"Noto Sans TC 90":90,"Noto Sans TC 91":91,"Noto Sans TC 92":92,"Noto Sans TC 93":93,"Noto Sans TC 94":94,"Noto Sans TC 95":95,"Noto Sans TC 96":96,"Noto Sans TC 97":97,"Noto Sans TC 98":98,"Noto Sans TC 99":99,"Noto Sans TC 100":100,"Noto Sans TC 101":101,"Noto Sans TC 102":102,"Noto Sans TC 103":103,"Noto Sans TC 104":104}
 B.aw9=new A.dD(B.ajg,105,t.fF)
 B.E=new A.cs(4,"selected")
@@ -140842,7 +140842,7 @@ for(q=0;q<9;++q){p=B.aes[q].a
 l.push(A.Zr(p[0],"candle",p[1],p[2],B.bE,p[3]))}l=A.Zr("agpia","scroll","Agpia","\u0627\u0644\u0623\u062c\u0628\u064a\u0629",l,n)
 p=A.b([],m)
 for(q=0;q<18;++q){o=B.aeC[q]
-p.push(A.Zr(o.a,"candle",o.b,o.c,B.bE,n))}return A.Zr("raiz","church","Biblioteca","\u0627\u0644\u0645\u0643\u062a\u0628\u0629",A.b([l,B.a3V,B.a3W,B.a3L,A.Zr("diacono","book","Gu\xeda del di\xe1cono","\u062e\u062f\u0645\u0629 \u0627\u0644\u0634\u0645\u0627\u0633",p,n),B.a3U],m),n)})
+p.push(A.Zr(o.a,"candle",o.b,o.c,B.bE,n))}return A.Zr("raiz","church","Biblioteca","\u0627\u0644\u0645\u0643\u062a\u0628\u0629",A.b([l,B.a3V,B.a3W,B.a3P,A.Zr("diacono","deacon-cross","Gu\xeda del di\xe1cono","\u062e\u062f\u0645\u0629 \u0627\u0644\u0634\u0645\u0627\u0633",p,n),B.a3U],m),n)})
 r($,"bxe","qr",()=>$.Tf())
 s($,"bAu","EI",()=>A.bsK(0,t.i))
 s($,"bDq","ajA",()=>new A.Og($.ai()))
