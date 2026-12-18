@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/katameros/nuevo/">
+
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Lecturas y oraciones coptas en español, copto y árabe">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="La palabra de Dios">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>La palabra de Dios</title>
+  <link rel="manifest" href="manifest.json">
+  <!-- Sin selección ni copia del texto (pedido de la diócesis). -->
+  <style>
+    html, body, flt-glass-pane, flt-semantics-host, flt-semantics * {
+      -webkit-user-select: none !important; user-select: none !important;
+      -webkit-touch-callout: none !important;
+    }
+    input, textarea { -webkit-user-select: text !important; user-select: text !important; }
+  </style>
+  <script src="passkey.js"></script>
+  <script>
+    (function () {
+      var editable = function (e) { var t = e.target; return t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA'); };
+      ['copy', 'cut', 'contextmenu', 'selectstart', 'dragstart'].forEach(function (ev) {
+        document.addEventListener(ev, function (e) { if (!editable(e)) e.preventDefault(); }, true);
+      });
+    })();
+  </script>
+  <!-- Protección de pantalla: se tapa el contenido cuando la app pierde el foco,
+       al pasar a segundo plano o con las teclas de captura (no es infalible). -->
+  <style>
+    #pz-shield { position: fixed; inset: 0; z-index: 2147483647; display: none;
+      align-items: center; justify-content: center; flex-direction: column; gap: 10px;
+      background: rgba(246, 240, 228, .9); -webkit-backdrop-filter: blur(28px); backdrop-filter: blur(28px);
+      color: #7a1f1f; font: 600 18px Georgia, serif; text-align: center; }
+    #pz-shield.on { display: flex; }
+    #pz-shield small { font: 15px sans-serif; color: #6b5a3a; }
+  </style>
+  <script>
+    (function () {
+      var el;
+      var on = function () {
+        if (!el) {
+          el = document.createElement('div'); el.id = 'pz-shield';
+          el.innerHTML = '✠<div>La palabra de Dios</div><small>المحتوى محمي</small>';
+          document.documentElement.appendChild(el);
+        }
+        el.classList.add('on');
+      };
+      var off = function () { if (el && document.hasFocus() && !document.hidden) el.classList.remove('on'); };
+      window.addEventListener('blur', on);
+      document.addEventListener('visibilitychange', function () { document.hidden ? on() : setTimeout(off, 150); });
+      window.addEventListener('focus', function () { setTimeout(off, 150); });
+      window.addEventListener('pageshow', function () { setTimeout(off, 150); });
+      document.addEventListener('pointerdown', function () { setTimeout(off, 0); }, true);
+      var cap = function (e) {
+        var k = e.key || '';
+        var snap = k === 'PrintScreen' || k === 'Snapshot' || (e.metaKey && e.shiftKey) || (e.metaKey && k === 'Shift') || (e.shiftKey && k === 'Meta');
+        if (!snap) return;
+        on();
+        if (k === 'PrintScreen' && navigator.clipboard) { navigator.clipboard.writeText('').catch(function () {}); }
+        setTimeout(off, 2500);
+      };
+      document.addEventListener('keydown', cap, true);
+      document.addEventListener('keyup', cap, true);
+    })();
+  </script>
+</head>
+<body>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <!-- El cargador se pide siempre nuevo para que llegue la última versión. -->
+  <script>
+    (function () {
+      var s = document.createElement('script');
+      s.src = 'flutter_bootstrap.js?t=' + Date.now();
+      s.async = true;
+      document.body.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

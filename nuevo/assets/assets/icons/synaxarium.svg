@@ -1,0 +1,19 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1B0"/><stop offset=".45" stop-color="#E2B24A"/><stop offset="1" stop-color="#8E5C14"/></linearGradient>
+<linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF6CC"/><stop offset=".5" stop-color="#D9A53E"/><stop offset="1" stop-color="#9A6618"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8384A"/><stop offset="1" stop-color="#5E1220"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF7C2"/><stop offset=".45" stop-color="#FFB53A"/><stop offset="1" stop-color="#E2521E"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFDF6"/><stop offset=".6" stop-color="#F3E7CF"/><stop offset="1" stop-color="#D9C6A2"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B8CFF"/><stop offset="1" stop-color="#1E3E9A"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#FFD66B" stop-opacity=".7"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="32" cy="30" r="24" fill="url(#glow)"/>
+<path d="M12 60 L12 22 Q12 4 32 4 Q52 4 52 22 L52 60Z" fill="url(#g)" stroke="#8E5C14" stroke-width=".8"/>
+<path d="M16 57 L16 23 Q16 8 32 8 Q48 8 48 23 L48 57Z" fill="url(#r)"/>
+<circle cx="32" cy="22" r="10" fill="url(#gs)" stroke="#FFF1B0" stroke-width="1"/>
+<circle cx="32" cy="23" r="5.2" fill="#E9C9A0"/>
+<path d="M27 21 Q32 15 37 21 Q37 18 32 17 Q27 18 27 21Z" fill="#3A2A1A"/>
+<path d="M20 57 L22 36 Q32 30 42 36 L44 57Z" fill="url(#w)" stroke="#BBA680" stroke-width=".8"/>
+<path d="M32 33 L32 57" stroke="#C9962E" stroke-width="1.6"/><path d="M27 44 L37 44" stroke="#C9962E" stroke-width="1.6"/>
+<path d="M19 16 Q24 9 32 9" stroke="#FFF6CC" stroke-width="1.6" fill="none" opacity=".7"/>
+</svg>
