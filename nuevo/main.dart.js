@@ -100667,7 +100667,7 @@ q.push(new A.kI(A.an(A.a([p,B.af,o,n,B.ah,A.r5(A.mB(g.f?B.aA9:A.E(A.n("Entrar",B
 q=A.an(q,B.P,f,B.cF,B.k)
 p=e.ax
 o=p.rx
-return new A.nY(new A.Fm(A.an(A.a([new A.KT(new A.dh(new A.a8(0,1/0,s,1/0),q,f),!0,f),B.ah,B.U_,B.aJ,A.cz(A.E("Test -18-12-2026 A",f,f,f,f,f,A.ai(f,f,(o==null?p.k3:o).af(0.7),f,f,f,f,f,f,f,f,12,f,f,f,f,f,!0,f,0.5,f,f,f,f,f,f),f,f,f),f,f),B.aJ,B.pF,B.c6,new A.zv(!1,f)],r),B.P,f,B.i,B.k),f),440,f,f)}}
+return new A.nY(new A.Fm(A.an(A.a([new A.KT(new A.dh(new A.a8(0,1/0,s,1/0),q,f),!0,f),B.ah,B.U_,B.aJ,A.cz(A.E("Test -18-12-2026 B",f,f,f,f,f,A.ai(f,f,(o==null?p.k3:o).af(0.7),f,f,f,f,f,f,f,f,12,f,f,f,f,f,!0,f,0.5,f,f,f,f,f,f),f,f,f),f,f),B.aJ,B.pF,B.c6,new A.zv(!1,f)],r),B.P,f,B.i,B.k),f),440,f,f)}}
 A.aSo.prototype={
 $0(){return this.a.w=A.n("Escribe tu usuario y tu contrase\xf1a.",B.f)},
 $S:0}
@@ -103592,7 +103592,7 @@ a1.push(B.c6)
 a1.push(B.oW)
 a1.push(B.aJ)
 a=q.rx
-a1.push(A.cz(A.E("La Palabra de Dios \xb7 Test -18-12-2026 A",e,e,e,e,e,A.ai(e,e,a==null?q.k3:a,e,e,e,e,e,e,e,e,12.5,e,e,e,e,e,!0,e,e,e,e,e,e,e,e),e,e,e),e,e))
+a1.push(A.cz(A.E("La Palabra de Dios \xb7 Test -18-12-2026 B",e,e,e,e,e,A.ai(e,e,a==null?q.k3:a,e,e,e,e,e,e,e,e,12.5,e,e,e,e,e,!0,e,e,e,e,e,e,e,e),e,e,e),e,e))
 a1.push(B.aJ)
 a1.push(B.pF)
 return A.k0(A.a([new A.dy(new A.BM(c,b,e,B.nY,e),760,e),new A.dy(new A.a4(B.dn,A.an(A.b8L(a1),B.P,e,B.i,B.k),e),760,e)],a0),B.pP,e,B.a2,!1)},
