@@ -1,0 +1,636 @@
+{
+"id": "himnos-kiahk",
+"service": "himnos",
+"sample": false,
+"title": {
+"es": "Himnos del mes de Kiahk",
+"ar": "ألحان شهر كيهك"
+},
+"sections": [
+{
+"title": {
+"es": "Versos de los platillos",
+"ar": "أرباع الناقوس"
+},
+"rows": [
+{
+"role": "text",
+"es": "Salve a Gabriel, el gran Arcángel, salve a quien anunció a la Virgen María.",
+"cop": "Ⲭⲉⲣⲉ Ⲅⲁⲃⲣⲓⲏⲗ: ⲡⲓⲛⲓϣϯ ⲛ̀ⲁⲣⲭⲓⲁⲅⲅⲉⲗⲟⲥ: ⲭⲉⲣⲉ ⲫⲏⲉ̀ⲧⲁϥ ϩⲓϣⲉⲛⲛⲟⲩϥⲓ: ⲙ̀Ⲙⲁⲣⲓⲁ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+"ar": "السلام لغبريال، رئيس الملائكة العظيم. السلام للذي بشرَ، مريم العذراء."
+},
+{
+"role": "text",
+"es": "Salve a Juan, el gran Precursor; salve al sacerdote y el pariente de Emmanuel.",
+"cop": "Ⲭⲉⲣⲉ Ⲓⲱⲁⲛⲛⲏⲥ: ⲡⲓⲛⲓϣϯ ⲙ̀ⲡ̀ⲣⲟⲇⲣⲟⲙⲟⲥ: ⲭⲉⲣⲉ ⲡⲓⲟⲩⲏⲃ: ⲡ̀ⲥⲩⲅⲅⲉⲛⲏⲥ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ.",
+"ar": "السلام ليوحنا، السابق العظيم، السلام للكاهن، نسيب عمانوئيل."
+}
+]
+},
+{
+"title": {
+"es": "Primera doxología de Kiahk, a la Virgen",
+"ar": "ذكصولوجية كيهك (١) للسيدة العذراء"
+},
+"rows": [
+{
+"role": "text",
+"es": "Si hablo de ti, ¡oh trono/ de los querubines!/ mi lengua nunca se cansa/ de bendecirte.",
+"cop": "Ⲕⲉ ⲅⲁⲣ ⲁⲓϣⲁⲛⲥⲁϫⲓ ⲉⲑⲃⲏϯ: ⲱ̀ ⲡⲓϩⲁⲣⲙⲁ ⲛ̀ⲭⲉⲣⲟⲩⲃⲓⲙⲓⲕⲟⲛ: ⲡⲁⲗⲁⲥ ⲛⲁϧⲓⲥⲓ ⲁⲛ ⲉ̀ⲛⲉϩ: ⲧⲉⲛⲉⲣⲙⲁⲕⲁⲣⲓⲍⲓⲛ ⲙ̀ⲙⲟ.",
+"ar": "لأني إذا ما تكلمتُ من أجلكِ، أيتها المركبة الشاروبيمية، فإن لساني لا يتعب أبداً، في تطويبك"
+},
+{
+"role": "text",
+"es": "Porque de verdad iré a los atrios/ de la casa de David/ para obtener una oración a través de él/ para alabar tu dignidad.",
+"cop": "Ϫⲉ ⲟⲛⲧⲱⲥ ⲅⲁⲣ ϯⲛⲁϣⲉⲛⲏⲓ: ϣⲁ ⲛⲓⲁⲩⲗⲏⲟⲩ ⲛ̀ⲧⲉ ⲡ̀ⲏⲓ ⲛ̀Ⲇⲁⲩⲓⲇ: ⲛ̀ⲧⲁϭⲓ ⲛ̀ⲟⲩⲥ̀ⲙⲏ ⲉ̀ⲃⲟⲗϩⲓⲧⲟⲧϥ: ⲉⲑⲣⲓⲥⲁϫⲓ ⲙ̀ⲡⲉⲧⲁⲓⲟ.",
+"ar": "لأنني أمضي حقاً، إلى ديار بيت داود، لأحظى بصوتٍ به، أنطق بكرامتِكِ."
+},
+{
+"role": "text",
+"es": "Porque Dios estuvo en las/ fronteras de Judea/ otorgó Su voz con júbilo/ y la tribu de Judá Lo aceptó.",
+"cop": "Ϫⲉ ⲁ̀ Ⲫⲛⲟⲩϯ ⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧϥ: ϧⲉⲛ ⲛⲓⲑⲱϣ ⲛ̀ⲧⲉ Ϯⲓⲟⲩⲇⲉⲁ̀: ⲁϥϯ ⲛ̀ⲧⲉϥⲥ̀ⲙⲏ ϧⲉⲛ ⲟⲩⲑⲉⲗⲏⲗ: ⲁ̀ⲧ̀ⲫⲩⲗⲏ ⲛ̀Ⲓⲟⲩⲇⲁ ϣⲟⲡϥ ⲉ̀ⲣⲟⲥ.",
+"ar": "لان الله وقف، في حدود اليهودية، وأعطى صوته بتهليل، فقبله سبط يهوذا."
+},
+{
+"role": "text",
+"es": "La tribu de Judá es la Virgen/ quien dio a luz a nuestro Salvador/ Asimismo, después de Su nacimiento/ siguió siendo virgen.",
+"cop": "Ⲧⲫⲩⲗⲏ ⲛ̀Ⲓⲟⲩⲇⲁ ⲧⲉ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ⲑⲏⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲙ̀Ⲡⲉⲛⲥⲱⲧⲏⲣ: ⲟⲩⲟϩ ⲟⲛ ⲙⲉⲛⲉⲛⲥⲁ ⲑ̀ⲣⲉⲥⲙⲁⲥϥ: ⲁⲥⲟ̀ϩⲓ ⲉⲥⲟⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ.",
+"ar": "العذراء هي سبط يهوذا، التي ولدت مخلصنا. وبعد ولادته أيضاً، بقيتْ عذراء."
+},
+{
+"role": "text",
+"es": "Por medio de la voz/ del ángel Gabriel/ te damos la paz ¡oh, Madre/ de Dios, María!",
+"cop": "Ⲉⲃⲟⲗ ⲅⲁⲣ ϩⲓⲧⲉⲛ ϯⲫⲱⲛⲏ: ⲛ̀ⲧⲉ Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓⲁⲅⲅⲉⲗⲟⲥ: ⲧⲉⲛϯ ⲛⲉ ⲙ̀ⲡⲓⲭⲉⲣⲉⲧⲓⲥⲙⲟⲥ: ⲱ̀ ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ Ⲙⲁⲣⲓⲁ.",
+"ar": "وبصوت، الملاك غبريال، نعطيك السلام، يا والدة الإله مريم."
+},
+{
+"role": "text",
+"es": "Dios te salva/ Gabriel te salva/ y nosotros te salvamos/ Te exaltamos diciendo: “Salve a ti”.",
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ Ⲫⲛⲟⲩϯ: ⲭⲉⲣⲉ ⲛⲉ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ Ⲅⲁⲃⲣⲓⲏⲗ: ⲭⲉⲣⲉ ⲛⲉ ⲉ̀ⲃⲟⲗϩⲓⲧⲟⲧⲉⲛ: ϫⲉ ⲭⲉⲣⲉ ⲛⲉ ⲧⲉⲛϭⲓⲥⲓ ⲙ̀ⲙⲟ.",
+"ar": "السلام لك من قبل الله. السلام لك من قبل غبريال. السلام لك من قبلنا. نعظمك قائلين السلام لك."
+},
+{
+"role": "text",
+"es": "El ángel puro Gabriel/ anunció a la Virgen/ y después le dio la paz y la fortaleció/ con estas palabras:",
+"cop": "Ⲡⲓⲁⲅⲅⲉⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲅⲁⲃⲣⲓⲏⲗ: ⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛ̀ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ⲙⲉⲛⲉⲛⲥⲁ ⲡⲓⲁⲥⲡⲁⲥⲙⲟⲥ: ⲁϥⲧⲁϫⲣⲟ ⲙ̀ⲙⲟⲥ ϧⲉⲛ ⲡⲉϥⲥⲁϫⲓ.",
+"ar": "غبريال الملاك، الطاهر بشرَ العذراء. وبعد أن أهداها السلام قواها بقوله."
+},
+{
+"role": "text",
+"es": "\"No temas, María,/ porque has encontrado gracia ante Dios/ Concebirás y darás a luz/ a un Hijo.",
+"cop": "Ϫⲉ ⲙ̀ⲡⲉⲣⲉⲣϩⲟϯ Ⲙⲁⲣⲓⲁⲙ: ⲁ̀ⲣⲉϫⲓⲙⲓ ⲅⲁⲣ ⲛ̀ⲟⲩϩ̀ⲙⲟⲧ: ϧⲁⲧⲉⲛ Ⲫ̀ⲛⲟⲩϯ ϩⲏⲡⲡⲉ ⲅⲁⲣ ⲧⲉⲣⲁⲉⲣⲃⲟⲕⲓ: ⲟⲩⲟϩ ⲛ̀ⲧⲉⲙⲓⲥⲓ ⲛ̀ⲟⲩϣⲏⲣⲓ.",
+"ar": "لا تخافي يا مريم لانك قد وجدت نعمة عند الله. ها ستحبلين وتلدين ابناً."
+},
+{
+"role": "text",
+"es": "El Señor Dios le dará/ el trono de David, su padre/ reinará sobre la casa de Jacob/ para siempre\".",
+"cop": "Ⲉϥⲉ̀ϯ ⲛⲁϥ ⲛ̀ϫⲉ Ⲡϭⲟⲓⲥ Ⲫⲛⲟⲩϯ: ⲙ̀ⲡⲓⲑ̀ⲣⲟⲛⲟⲥ ⲛ̀ⲧⲉ Ⲇⲁⲩⲓⲇ ⲡⲉϥⲓⲱⲧ: ϥ̀ⲛⲁⲉ̀ⲣⲟⲩⲣⲟ ⲉ̀ϫⲉⲛ ⲡ̀ⲏⲓ ⲛ̀Ⲓⲁⲕⲱⲃ: ϣⲁ ⲉ̀ⲛⲉϩ ⲛ̀ⲧⲉ ⲡⲓⲉ̀ⲛⲉϩ.",
+"ar": "ويعطيه الرب الإله كرسي داود أبيه. ويملك على بيت يعقوب إلى أبد الأبد."
+},
+{
+"role": "text",
+"es": "Por eso siempre te glorificamos,/ como la Madre de Dios,/ pide al Señor por nosotros/ para que perdone nuestros pecados.",
+"cop": "Ⲉⲑⲃⲉ ⲫⲁⲓ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲉ: ϩⲱⲥ ⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ: ⲙⲁϯϩⲟ ⲉ̀Ⲡϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+"ar": "من أجل هذا نمجدك كوالدة الإله كل حين اسألي الرب عنا ليغفر لنا خطايانا."
+},
+{
+"role": "text",
+"es": "Salve a Ti, ¡oh, Virgen!/ la verdadera Reina/ Salve al orgullo de nuestra especie,/ porque diste a luz para nosotros a Emmanuel.",
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ϯⲟⲩⲣⲱ ⲙ̀ⲙⲏⲓ ⲛ̀ⲁ̀ⲗⲏⲑⲓⲛⲏ: ⲭⲉⲣⲉ ⲡ̀ϣⲟⲩϣⲟⲩ ⲛ̀ⲧⲉ ⲡⲉⲛⲅⲉⲛⲟⲥ: ⲁ̀ⲣⲉϫ̀ⲫⲟ ⲛⲁⲛ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ.",
+"ar": "السلام لكِ أيتها العذراء، الملكة الحقيقية الحقانية. السلام لفخر جنسنا، لأنك ولدتِ لنا عمانوئيل."
+},
+{
+"role": "text",
+"es": "¡Oh, intercesora de confianza!,/ te pedimos que te acuerdes de nosotros/ ante nuestro Señor, Jesucristo,/ para que perdone nuestros pecados.",
+"cop": "Ⲧⲉⲛϯϩⲟ ⲁ̀ⲣⲓⲡⲉⲛⲙⲉⲩⲓ: ⲱ̀ ϯⲡ̀ⲣⲟⲥⲧⲁⲧⲏⲥ ⲉ̀ⲧⲉⲛϩⲟⲧ: ⲛⲁϩⲣⲉⲛ Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+"ar": "نسألك أذكرينا، أيتها الشفيعة الأمينة، أمام ربنا يسوع المسيح، ليغفر لنا خطايانا."
+}
+]
+},
+{
+"title": {
+"es": "Segunda doxología de Kiahk, a la Virgen",
+"ar": "ذكصولوجية كيهك (٢) للسيدة العذراء"
+},
+"rows": [
+{
+"role": "text",
+"es": "Tu belleza ¡oh Virgen!/ María hija del rey David/ Ella está a la derecha de Jesucristo/ el amado Hijo de Dios.",
+"cop": "Ⲉⲣⲉ ⲡ̀ⲥⲟⲗⲥⲉⲗ ⲛ̀ϯⲡⲁⲣⲑⲉⲛⲟⲥ: Ⲙⲁⲣⲓⲁ ⲧ̀ϣⲉⲣⲓ ⲙ̀ⲡ̀ⲟⲩⲣⲟ Ⲇⲁⲩⲓⲇ: ⲥⲁⲟⲩⲓⲛⲁⲙ ⲛ̀Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ ⲡⲓⲙⲉⲛⲣⲓⲧ.",
+"ar": "زينتك يا مريم العذراء، يا ابنة الملك داود، هي عن يمين يسوع المسيح، ابن الله الحبيب."
+},
+{
+"role": "text",
+"es": "Según dijo en el Salmo,/ el rey David el salmista:/ \"la Reina está/ a la derecha del Trono\".",
+"cop": "Ⲕⲁⲧⲁ ⲡ̀ⲥⲁϫⲓ ⲛ̀Ⲇⲁⲩⲓⲇ ⲡ̀ⲟⲩⲣⲟ: ⲡⲓϩⲩⲙⲛⲟⲇⲟⲥ ϧⲉⲛ ⲡⲓⲯⲁⲗⲙⲟⲥ: ϫⲉ ⲁⲥⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧⲥ ⲛ̀ϫⲉ ϯⲟⲩⲣⲱ: ⲥⲁⲟⲩⲓⲛⲁⲙ ⲙ̀ⲡⲓⲑ̀ⲣⲟⲛⲟⲥ.",
+"ar": "كقول داود الملك، المرتل في المزمور، ”قامت الملكة، عن يمين العرش.“"
+},
+{
+"role": "text",
+"es": "Estás más exaltada que los querubines/ ¡oh Madre de Dios poderoso!/ y más honrada que los serafines/ en el cielo y en la tierra.",
+"cop": "Ⲧⲉϭⲟⲥⲓ ⲉ̀ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ: ⲱ̀ ⲑ̀ⲙⲁⲩ ⲙ̀Ⲫⲛⲟⲩϯ ⲫⲁ ⲡⲓⲁ̀ⲙⲁϩⲓ: ⲧⲉⲧⲁⲓⲏⲟⲩⲧ ⲉ̀ⲛⲓⲥⲉⲣⲁⲫⲓⲙ: ϧⲉⲛ ⲧ̀ⲫⲉ ⲛⲉⲙ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ.",
+"ar": "أنتِ أرفع من الشاروبيم، وأكرم من السارافيم، في السماء وعلى الأرض، يا أم الله ذي العزة."
+},
+{
+"role": "text",
+"es": "Bienaventurada eres, ¡oh, María!/ porque diste a luz al Verdadero/ Tu virginidad está sellada/ y sigues siendo virgen.",
+"cop": "Ⲱⲟⲩⲛⲓⲁϯ ⲛ̀ⲑⲟ Ⲙⲁⲣⲓⲁ: ϫⲉ ⲁⲣⲉϫ̀ⲫⲟ ⲙ̀ⲡⲓⲁ̀ⲗⲏⲑⲓⲛⲟⲥ: ⲉⲥⲧⲟⲃ ⲛ̀ϫⲉ ⲧⲉⲡⲁⲣⲑⲉⲛⲓⲁ̀: ⲉ̀ⲣⲉⲟ̀ϩⲓ ⲉ̀ⲣⲉⲟⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ.",
+"ar": "طوباك أنت يا مريم، لأنك ولدتِ [الإله] الحقيقي، وبتوليتك مختومة، وأنت باقية عذراء."
+},
+{
+"role": "text",
+"es": "Según dijo Isaías/ con voz de júbilo:/ \"He aquí una virgen que dará a luz/ a Emmanuel para nosotros\".",
+"cop": "Ⲕⲁⲧⲁ ⲫ̀ⲣⲏϯ ⲉⲧⲁϥϫⲟⲥ: ⲛ̀ϫⲉ Ⲏⲥⲁⲏ̀ⲁⲥ ϧⲉⲛ ⲟⲩⲥ̀ⲙⲏ ⲛ̀ⲑⲉⲗⲏⲗ: ϫⲉ ⲓⲥ ⲁ̀ⲗⲟⲩ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ: ⲉⲥⲉ̀ⲙⲓⲥⲓ ⲛⲁⲛ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ.",
+"ar": "كما قال أشعياء، بصوت التهليل، ها فتاة عذراء، ستلد لنا عمانوئيل."
+},
+{
+"role": "text",
+"es": "Te magnificamos diariamente/ diciendo con Gabriel:/ \"Alégrate, llena de gracia/ el Señor está contigo\".",
+"cop": "Ⲧⲉⲛϭⲓⲥⲓ ⲙ̀ⲙⲟ ⲙ̀ⲙⲏⲓⲛⲓ ⲙ̀ⲙⲏⲓⲛⲓ: ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ ⲛⲉⲙ Ⲅⲁⲃⲣⲓⲏⲗ: ϫⲉ ⲭⲉⲣⲉ ⲕⲉⲭⲁⲣⲓⲧⲱⲙⲉⲛⲏ: ⲟ̀ Ⲕⲩⲣⲓⲟⲥ ⲙⲉⲧⲁ ⲥⲟⲩ.",
+"ar": "نعظمك كل يوم، قائلين مع غبريال، إفرحي يا ممتلئة نعمة، الرب معكِ."
+},
+{
+"role": "text",
+"es": "Salve a Ti, ¡oh Virgen!/ te alabamos/ con el ángel Gabriel/ el Señor está contigo.",
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ⲧⲉⲛⲉⲣⲙⲁⲕⲁⲣⲓⲍⲓⲛ ⲙ̀ⲙⲟ: ⲛⲉⲙ Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓⲁⲅⲅⲉⲗⲟⲥ: ⲟⲩⲟϩ Ⲡϭⲟⲓⲥ ϣⲟⲡ ⲛⲉⲙⲉ.",
+"ar": "السلام لك أيتها العذراء، نطوبك، مع غبريال الملاك، الرب معكِ."
+},
+{
+"role": "text",
+"es": "¡Oh, intercesora de confianza,/ Te pedimos que te acuerdes de nosotros/ ante nuestro Señor, Jesucristo,/ para que perdone nuestros pecados.",
+"cop": "Ⲧⲉⲛϯϩⲟ ⲁ̀ⲣⲓⲡⲉⲛⲙⲉⲩⲓ: ⲱ̀ ϯⲡ̀ⲣⲟⲥⲧⲁⲧⲏⲥ ⲉ̀ⲧⲉⲛϩⲟⲧ: ⲛⲁϩⲣⲉⲛ Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+"ar": "نسألك أذكرينا، أيتها الشفيعة الأمينة، أمام ربنا يسوع المسيح، ليغفر لنا خطايانا."
+}
+]
+},
+{
+"title": {
+"es": "Tercera doxología de Kiahk, al arcángel Gabriel",
+"ar": "ذكصولوجية كيهك (٣) للملاك غبريال"
+},
+"rows": [
+{
+"role": "text",
+"es": "Eres verdaderamente grande/ ¡oh, buen anunciador!/ en los rituales angelicales/ y en las órdenes celestiales.",
+"cop": "Ⲛⲑⲟⲕ ⲟⲩⲛⲓϣϯ ⲁ̀ⲗⲏⲑⲱⲥ: ⲱ̀ ⲡⲓϥⲁⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛ̀ⲕⲁⲗⲟⲥ: ϧⲉⲛ ⲛⲓⲧⲁⲝⲓⲥ ⲛ̀ⲁⲅⲅⲉⲗⲓⲕⲟⲛ: ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲛ̀ⲉ̀ⲡⲟⲩⲣⲁⲛⲓⲟⲛ.",
+"ar": "أنتَ عظيم حقاً، أيها المبشر الحسن، في الطقوس الملائكية، والطغمات السمائية."
+},
+{
+"role": "text",
+"es": "¡Oh, Gabriel el anunciador!/ el grande entre los ángeles/ y las santas órdenes exaltadas,/ portador de la espada ardiente.",
+"cop": "Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓϥⲁⲓϣⲉⲛⲛⲟⲩϥⲓ: ⲡⲓⲛⲓϣϯ ϧⲉⲛ ⲛⲓⲁⲅⲅⲉⲗⲟⲥ: ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲉⲧϭⲟⲥⲓ: ⲉⲧϥⲁⲓ ϧⲁ ⲧ̀ⲥⲏϥⲓ ⲛ̀ϣⲁϩ ⲛ̀ⲭ̀ⲣⲱⲙ.",
+"ar": "يا غبريال المبشر، العظيم في الملائكة، والطغمات المقدسة العلوية، حامل السيف الملتهب ناراً."
+},
+{
+"role": "text",
+"es": "Daniel el profeta/ ha visto tu dignidad/ y le has anunciado el misterio/ de la Trinidad vivificante.",
+"cop": "Ⲁϥⲛⲁⲩ ⲅⲁⲣ ⲉ̀ⲡⲉⲕⲧⲁⲓⲟ: ⲛ̀ϫⲉ Ⲇⲁⲛⲓⲏⲗ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ⲟⲩⲟϩ ⲁⲕⲧⲁⲙⲟϥ ⲉ̀ⲡⲓⲙⲩⲥⲧⲏⲣⲓⲟⲛ: ⲛ̀ϯⲧ̀ⲣⲓⲁⲥ ⲛ̀ⲣⲉϥⲧⲁⲛϧⲟ.",
+"ar": "قد نظر كرامتك، دانيال النبي، واعلمته سر، الثالوث المحيي."
+},
+{
+"role": "text",
+"es": "Y Zacarías el sacerdote,/ tú le has anunciado/ el nacimiento del precursor/ Juan el Bautista.",
+"cop": "Ⲟⲩⲟϩ Ⲍⲁⲭⲁⲣⲓⲁⲥ ⲡⲓⲟⲩⲏⲃ: ⲛ̀ⲑⲟⲕ ⲁⲕϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛⲁϥ: ϧⲉⲛ ⲡ̀ϫⲓⲛⲙⲓⲥⲓ ⲙ̀ⲡⲓⲡ̀ⲣⲟⲇⲣⲟⲙⲟⲥ: Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥϯⲱⲙⲥ.",
+"ar": "وزكريا الكاهن، أنتَ بشرته، بميلاد السابق، يوحنا المعمدان."
+},
+{
+"role": "text",
+"es": "Asimismo, anunciaste a la Virgen diciendo/ : “Salve a ti ¡oh, llena de gracia!/ el Señor está contigo y darás a luz/ al Salvador de todo el mundo.",
+"cop": "Ⲁⲕϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲟⲛ ⲛ̀ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ϫⲉ ⲭⲉⲣⲉ ⲑⲏⲉⲑⲙⲉϩ ⲛ̀ϩ̀ⲙⲟⲧ: Ⲡϭⲟⲓⲥ ⲛⲉⲙⲉ ⲧⲉⲣⲁⲙⲓⲥⲓ: ⲙ̀Ⲡⲓⲥⲱⲧⲏⲣ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ.",
+"ar": "وبشرت أيضاً العذراء، قائلاً السلام لكِ يا ممتلئة نعمة، الرب معك ستلدين، مخلص العالم كله."
+},
+{
+"role": "text",
+"es": "Intercede por nosotros/ ¡oh, puro Arcángel!/ Gabriel el anunciador/ para que perdone nuestros pecados.",
+"cop": "Ⲁⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲁⲣⲭⲓⲁⲅⲅⲉⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ: Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓϥⲁⲓϣⲉⲛⲛⲟⲩϥⲓ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+"ar": "اشفع فينا، يارئيس الملائكة الطاهر، غبريال المبشر، ليغفر لنا خطايانا."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta del Evangelio (primer domingo)",
+"ar": "مرد الإنجيل (الأحد الأول)"
+},
+"rows": [
+{
+"role": "text",
+"es": "El Señor envió a Gabriel/ para comunicar a Zacarías/ la noticia del nacimiento de Juan/ que quitó el oprobio de Isabel.",
+"cop": "",
+"ar": "ارسل الرب غبريال ليبشر زكريا بميلاد يوحنا لينزع عار اليصابات"
+},
+{
+"role": "text",
+"es": "Eres más exaltado que los patriarcas/ y más honrado que los profetas,/ porque entre los nacidos de las mujeres/ no hay nadie como tú.",
+"cop": "",
+"ar": "انت عال عن البطاركة ومكرم عن الانبياء لانه لم يقم في مواليد النساء من يشبهك"
+},
+{
+"role": "text",
+"es": "Bendito sea el Padre, el Hijo y el Espíritu Santo: la Trinidad Perfecta que ante ella nos postramos y glorificamos.",
+"cop": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+"ar": "لأنه مباركٌ الآبُ والإبنُ والروحُ القدسُ، الثالوثُ الكاملُ، نسجدُ له ونمجدُه."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta del Evangelio (segundo domingo)",
+"ar": "مرد الإنجيل (الأحد الثاني)"
+},
+"rows": [
+{
+"role": "text",
+"es": "Te damos la paz junto con el ángel Gabriel, y decimos: Salve a Ti oh llena de gracia, el Señor es contigo.",
+"cop": "Ⲧⲉⲛϯ ⲛⲉ ⲙ̀ⲡⲓⲭⲉⲣⲉⲧⲓⲥⲙⲟⲥ ⲛⲉⲙ Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓⲁⲅⲅⲉⲗⲟⲥ: ϫⲉ ⲭⲉⲣⲉ ⲕⲉ ⲭⲁⲣⲓⲧⲱⲙⲉⲛⲏ: ⲟ̀ ⲕⲩⲣⲓⲟⲥ ⲙⲉⲧⲁ ⲥⲟⲩ.",
+"ar": "نعطيك السلام مع غبريال الملاك قائلين: السلام لك يا ممتلئة نعمة الرب معك."
+},
+{
+"role": "text",
+"es": "Por eso siempre te glorificamos, como la Madre de Dios, pide al Señor por nosotros para que perdone nuestros pecados.",
+"cop": "Ⲉⲑⲃⲉ ⲫⲁⲓ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲉ: ϩⲱⲥ ⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ: ⲙⲁϯϩⲟ ⲉ̀Ⲡϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉⲃⲟⲗ.",
+"ar": "من أجل هذا نمجدك كوالدة الإله كل حين: اسألي الرب عنا ليغفر لنا خطايانا"
+},
+{
+"role": "text",
+"es": "Bendito sea el Padre, el Hijo y el Espíritu Santo: la Trinidad Perfecta que ante ella nos postramos y glorificamos.",
+"cop": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫ̀ⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+"ar": "لأنه مباركٌ الآبُ والإبنُ والروحُ القدسُ، الثالوثُ الكاملُ، نسجدُ له ونمجدُه."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta del Evangelio (tercer domingo)",
+"ar": "مرد الإنجيل (الأحد الثالث)"
+},
+"rows": [
+{
+"role": "text",
+"es": "Te exaltamos dignamente junto con Isabel tu pariente, y decimos: \"Bendita tú eres entre las mujeres y bendito es el fruto de tu vientre\".",
+"cop": "Ⲧⲉⲛϭⲓⲥⲓ ⲙ̀ⲙⲟ ϧⲉⲛ ⲟⲩⲉⲙⲡ̀ϣⲁ: ⲛⲉⲙ Ⲉⲗⲓⲥⲁⲃⲉⲧ ⲧⲉⲥⲩⲅⲅⲉⲛⲏⲥ: ϫⲉ ⲧⲉⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ⲑⲟ ϧⲉⲛ ⲛⲓϩⲓⲟ̀ⲙⲓ: ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲡ̀ⲟⲩⲧⲁϩ ⲛ̀ⲧⲉ ⲧⲉⲛⲉϫⲓ.",
+"ar": "نرفعك باستحقاق مع اليصابات نسيبتك قائلين مباركة انت في النساء ومباركة هي ثمرة بطنك."
+},
+{
+"role": "text",
+"es": "Por eso siempre te glorificamos…",
+"cop": "Ⲉⲑⲃⲉ ⲫⲁⲓ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲉ…",
+"ar": "من أجل هذا نمجدك..."
+},
+{
+"role": "text",
+"es": "Bendito sea…",
+"cop": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ…",
+"ar": "لأنه مباركٌ..."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta del Evangelio (cuarto domingo)",
+"ar": "مرد الإنجيل (الأحد الرابع)"
+},
+"rows": [
+{
+"role": "text",
+"es": "Isabel dio a luz a un hijo,/ le puso por nombre Juan/ y Zacarías el sacerdote se le soltó/ la boca bendiciendo a Dios.",
+"cop": "",
+"ar": "ولدت اليصابات ابنا دعت اسمه يوحنا زكريا الكاهن انفتح فاه مسبحا الله."
+},
+{
+"role": "text",
+"es": "Entre los nacidos de las mujeres/ no hay nadie como tú/ eres grande entre todos los santos/ ¡Oh, Juan el Bautista!",
+"cop": "",
+"ar": "لم يقم في مواليد النساء من يشبهك انت عظيم في القديسين كلهم يا يوحنا المعمدان."
+},
+{
+"role": "text",
+"es": "Bendito sea…",
+"cop": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ…",
+"ar": "لأنه مباركٌ..."
+}
+]
+},
+{
+"title": {
+"es": "Final del servicio",
+"ar": "نهاية الخدمة"
+},
+"rows": [
+{
+"role": "text",
+"es": "¡Oh, quien naciste del Padre!, antes de todos los siglos, ¡Sálvanos y ten piedad de nosotros! …",
+"cop": "Ⲡⲓⲙⲓⲥⲓ ⲉ̀ⲃⲟⲗϧⲉⲛ Ⲫⲓⲱⲧ ϧⲁϫⲱⲟⲩ ⲛ̀ⲛⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ: ⲥⲱϯ...",
+"ar": "المولود من الاب قبل كل الدهور. خلصنا..."
+}
+]
+},
+{
+"title": {
+"es": "Hitenis (por las intercesiones)",
+"ar": "الهيتينيات"
+},
+"rows": [
+{
+"role": "text",
+"es": "Por las intercesiones de la Madre de Dios, Santa María. ¡Oh, Señor!, concédenos el perdón de nuestros pecados.",
+"cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ Ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲁⲣⲓⲁ: Ⲡϭⲟⲓⲥ...",
+"ar": "بشفاعات والدة الاله القديسة مريم يارب..."
+},
+{
+"role": "text",
+"es": "Por las intercesiones del puro arcángel/ Gabriel, el anunciador/ . ¡Oh, Señor!, concédenos el perdón de nuestros pecados.",
+"cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲁⲣⲭⲓⲁⲅⲅⲉⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓϥⲁⲓϣⲉⲛⲛⲟⲩϥⲓ: Ⲡϭⲟⲓⲥ...",
+"ar": "بشفاعات رئيس الملائكة الطاهر غبريال المبشر يارب..."
+},
+{
+"role": "text",
+"es": "Por las intercesiones de los siete arcángeles y de las órdenes celestiales. ¡Oh, Señor!, concédenos el perdón de nuestros pecados.",
+"cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ⲡⲓϣⲁϣϥ ⲛ̀ⲁⲣⲭⲓⲁⲅⲅⲉⲗⲟⲥ ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲛ̀ⲉ̀ⲡⲟⲩⲣⲁⲛⲓⲟⲛ: Ⲡϭⲟⲓⲥ...",
+"ar": "بشفاعات رؤساء الملائكة السبعة والطغمات السمائية، ياربُ..."
+},
+{
+"role": "text",
+"es": "Por las intercesiones del pariente/ de Emmanuel,/ Juan hijo de Zacarías/ . ¡Oh, Señor!, concédenos el perdón de nuestros pecados.",
+"cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲥⲩⲅⲅⲉⲛⲏⲥ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁⲭⲁⲣⲓⲁⲥ: Ⲡϭⲟⲓⲥ...",
+"ar": "بشفاعات نسيب عمانوئيل يوحنا ابن زكريا يارب..."
+},
+{
+"role": "text",
+"es": "Por las oraciones del sacerdote/ Zacarías y su mujer Isabel. ¡Oh, Señor!, concédenos el perdón de nuestros pecados.",
+"cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲡⲓⲟⲩⲏⲃ Ⲍⲁⲭⲁⲣⲓⲁⲥ ⲛⲉⲙ ⲧⲉϥⲥ̀ϩⲓⲙⲓ Ⲉⲗⲓⲥⲁⲃⲉⲧ: Ⲡϭⲟⲓⲥ...",
+"ar": "بصلوات الكاهن زكريا وامرأته اليصابات يارب..."
+},
+{
+"role": "text",
+"es": "Por las oraciones de los benditos/ ancianos, Joaquín y Ana. ¡Oh, Señor!, concédenos el perdón de nuestros pecados.",
+"cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲛⲓϧⲉⲗⲗⲟⲓ ⲧ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ Ⲓⲱⲁⲕⲓⲙ ⲛⲉⲙ Ⲁⲛⲛⲁ: Ⲡϭⲟⲓⲥ...",
+"ar": "صلوات الشيخين المباركين يواقيم وحنه يارب..."
+},
+{
+"role": "text",
+"es": "Por las oraciones de mis señores los padres apóstoles y de los otros, discípulos. ¡Oh, Señor!, concédenos el perdón de nuestros pecados.",
+"cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲛⲁϭⲟⲓⲥ ⲛ̀ⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ…",
+"ar": "بصلوات سادتي الآباء الرسل..."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta de los Hechos (primer y tercer domingo)",
+"ar": "مرد الإبركسيس (الأحد الأول والثالث)"
+},
+"rows": [
+{
+"role": "text",
+"es": "Salve a ti María, la paloma buena, que dio a luz para nosotros, Dios, el Verbo.",
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ: ϯϭⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ: ⲑⲏⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ: ⲙ̀Ⲫⲛⲟⲩϯ ⲡⲓⲗⲟⲅⲟⲥ.",
+"ar": "السلام لك يا مريم، الحمامة الحسنة، التي ولدت لنا، الله الكلمة."
+},
+{
+"role": "text",
+"es": "Salve a Gabriel, el gran arcángel, salve a quien anunció a la Virgen María.",
+"cop": "Ⲭⲉⲣⲉ Ⲅⲁⲃⲣⲓⲏⲗ: ⲡⲓⲛⲓϣϯ ⲛ̀ⲁⲣⲭⲓⲁⲅⲅⲉⲗⲟⲥ: ⲭⲉⲣⲉ ⲫⲏⲉ̀ⲧⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲙ̀Ⲙⲁⲣⲓⲁ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+"ar": "السلام لغبريال رئيس الملائكة العظيم. السلام للذي بشر مريم العذراء."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta de los Hechos (segundo domingo)",
+"ar": "مرد الإبركسيس (الأحد الثاني)"
+},
+"rows": [
+{
+"role": "text",
+"es": "Salve a ti María, la paloma buena, que dio a luz para nosotros, Dios, el Verbo.",
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ: ϯϭⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ: ⲑⲏⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ: ⲙ̀Ⲫⲛⲟⲩϯ ⲡⲓⲗⲟⲅⲟⲥ.",
+"ar": "السلام لك يا مريم الحمامة الحسنة التي ولدت لنا الله الكلمة."
+},
+{
+"role": "text",
+"es": "Salve a Gabriel, el anunciador, el grande entre los ángeles y las santas órdenes exaltadas, portador de la espada ardiente.",
+"cop": "Ⲭⲉⲣⲉ Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓϥⲁⲓϣⲉⲛⲛⲟⲩϥⲓ: ⲡⲓⲛⲓϣϯ ϧⲉⲛ ⲛⲓⲁⲅⲅⲉⲗⲟⲥ: ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲉⲧϭⲟⲥⲓ: ⲉⲧϥⲁⲓϧⲁ ⲧ̀ⲥⲏϥⲓ ⲛ̀ϣⲁϩ ⲛ̀ⲭ̀ⲣⲱⲙ.",
+"ar": "السلام لغبريال المبشر العظيم في الملائكة والطغمات المقدسة العلوية حامل السيف الملتهب ناراً."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta de los Hechos (cuarto domingo)",
+"ar": "مرد الإبركسيس (الأحد الرابع)"
+},
+"rows": [
+{
+"role": "text",
+"es": "Salve a ti, María, paz santa; salve a ti, María, Madre del Santísimo.",
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ̀: ϧⲉⲛ ⲟⲩⲭⲉⲣⲉ ⲉϥⲟⲩⲁⲃ: ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ̀: ⲑ̀ⲙⲁⲩ ⲙ̀ⲫⲏⲉⲑⲟⲩⲁⲃ.",
+"ar": "السلام لك يا مريم، سلاما مقدساً. السلام لك يا مريم، أم القدوس."
+},
+{
+"role": "text",
+"es": "Salve a Gabriel, el anunciador, el grande entre los ángeles y las santas órdenes exaltadas, portador de la espada ardiente.",
+"cop": "Ⲭⲉⲣⲉ Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓϥⲁⲓϣⲉⲛⲛⲟⲩϥⲓ: ⲡⲓⲛⲓϣϯ ϧⲉⲛ ⲛⲓⲁⲅⲅⲉⲗⲟⲥ: ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲉⲧϭⲟⲥⲓ: ⲉⲧϥⲁⲓϧⲁ ⲧ̀ⲥⲏϥⲓ ⲛ̀ϣⲁϩ ⲛ̀ⲭ̀ⲣⲱⲙ.\nⲠⲁϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: Ⲡⲓⲙⲓⲥⲓ ⲉ̀ⲃⲟⲗ ϧⲉⲛ Ⲫ̀ⲓⲱⲧ: ϧⲁϫⲱⲟⲩ ⲛ̀ⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ: ⲛⲁⲓ ⲛⲁⲛ ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲛⲁⲓ.\nⲚⲓⲭⲉⲣⲟⲃⲓⲙ ⲥⲉⲟⲩⲱϣⲧ ⲙ̀ⲙⲟϥ: Ⲛⲓⲥⲉⲣⲁⲫⲓⲙ ⲥⲉϯⲱ̀ⲟⲩ ⲛⲁϥ: ⲉⲩⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲭ̀ⲟⲩⲁⲃ ⲟⲩⲟϩ ⲭ̀ⲟⲩⲁⲃ.\nⲬ̀ⲟⲩⲁⲃ Ⲡ̀ϭⲟⲓⲥ ϧⲉⲛ ⲛⲓⲁ̀ⲛⲁ ⲛ̀ϣⲟ: ⲕ̀ⲧⲁⲓⲏⲟⲩⲧ ϧⲉⲛ ⲛⲓⲁ̀ⲛⲁ ⲛ̀ⲑ̀ⲃⲁ:\nⲛ̀ⲑⲟⲕ ⲟⲩⲥ̀ⲑⲟⲓⲛⲟⲩϥⲓ ⲡⲉ Ⲡⲁⲥⲱⲧⲏⲣ: ϫⲉ ⲁⲕⲓ̀ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+"ar": "السلام لغبريال المبشر، العظيم في الملائكة، والطغمات المقدسة العلوية، حامل السيف الملتهب ناراً.\nمحيَّر شهر كيهك\nيا ربي يسوع المسيح، المولود من الآب، قبل كل الدهور، إرحمنا كعظيم رحمتك.\nالشاروبيم يسجدون له، السيرافيم يمجدونه، صارخين قائلين: \"قدوس قدوس قدوس رب الألوف، مكرم بالربوات،\nأنت بخور يا مخلصي، لأنك أتيت وخلصتنا.\""
+}
+]
+},
+{
+"title": {
+"es": "Aspasmós Adam (primer domingo)",
+"ar": "الأسبسمس الآدام (الأحد الأول)"
+},
+"rows": [
+{
+"role": "text",
+"es": "",
+"cop": "Ⲍⲁⲭⲁⲣⲓⲁⲥ ⲡⲓⲟⲩⲏⲃ ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲃⲁⲣⲁⲭⲓⲁⲥ ⲉϥⲭⲏ ϧⲉⲛ ⲡⲓⲉⲣⲫⲉⲓ: ⲉϥⲧⲁⲗⲉ ⲟⲩⲥ̀ⲑⲟⲓⲛⲟⲩϥⲓ ⲉ̀ⲡ̀ϣⲱⲓ.",
+"ar": "زكريا الكاهن ابن براخيا فيما هو في الهيكل يرفع البخور."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲉⲧⲁϥⲛⲁⲩ ⲉ̀ⲡⲓⲟⲩⲱⲓⲛⲓ: ⲉⲧⲭⲏ ϧⲉⲛ ⲡⲉϥϩⲟ: ⲁϥⲉⲣϩⲟϯ ⲟⲩⲟϩ ⲁϥϩⲉⲓ: ϧⲁⲣⲁⲧⲟⲩ ⲛ̀ⲛⲉϥϭⲁⲗⲁⲩϫ.",
+"ar": "لما رأي النور الكائن في وجهه خاف وسقط تحت رجليه."
+}
+]
+},
+{
+"title": {
+"es": "Aspasmós Adam (segundo domingo)",
+"ar": "الأسبسمس الآدام (الأحد الثاني)"
+},
+"rows": [
+{
+"role": "text",
+"es": "",
+"cop": "Ⲛ̀ⲑⲟⲕ ⲟⲛ ⲁⲕϩⲱⲗ: ϣⲁ ⲑⲏⲉⲑⲟⲩⲁⲃ Ⲙⲁⲣⲓⲁ: ⲁⲕϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛⲁⲥ: ⲙ̀ⲫ̀ⲣⲁϣⲓ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
+"ar": "انت أيضاً طرت الي القديسة مريم وبشرتها بفرح العالم."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲟⲩⲟϩ ⲁⲕⲱϣ ⲉ̀ⲃⲟⲗ ⲉ̀ⲣⲟⲥ ϧⲉⲛ ⲟⲩⲥ̀ⲙⲏ ⲛ̀ⲑⲉⲗⲏⲗ: ϫⲉ ⲭⲉⲣⲉ ⲑⲏⲉⲑⲙⲉϩ ⲛ̀ϩ̀ⲙⲟⲧ ⲟⲩⲟϩ Ⲡϭⲟⲓⲥ ϣⲟⲡ ⲛⲉⲙⲉ.",
+"ar": "وصرخت اليها قائلا السلام لك يا ممتلئة نعمة الرب معك."
+}
+]
+},
+{
+"title": {
+"es": "Aspasmós Adam (tercer domingo)",
+"ar": "الأسبسمس الآدام (الأحد الثالث)"
+},
+"rows": [
+{
+"role": "text",
+"es": "",
+"cop": "Ⲟⲩⲛⲟⲩϥ ⲙ̀ⲙⲟ Ⲙⲁⲣⲓⲁ...",
+"ar": "إفرحي يا مريم..."
+}
+]
+},
+{
+"title": {
+"es": "Aspasmós Adam (cuarto domingo)",
+"ar": "الأسبسمس الآدام (الأحد الرابع)"
+},
+"rows": [
+{
+"role": "text",
+"es": "",
+"cop": "Ⲟⲩⲟⲩⲱⲓⲛⲓ ⲡⲉ Ⲫⲛⲟⲩϯ: ⲉϥϣⲟⲡ ϧⲉⲛ ⲡⲓⲟⲩⲱⲓⲛⲓ ϩⲁⲛⲁⲅⲅⲉⲗⲟⲥ ⲛ̀ⲟⲩⲱⲓⲛⲓ ⲉⲩⲉⲣϩⲩⲙⲛⲟⲥ ⲉ̀ⲣⲟϥ.",
+"ar": "الله هو نور وساكن في النور وملائكة النور تسبحه."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲁ ⲡⲓⲟⲩⲱⲓⲛⲓ ϣⲁⲓ ⲉ̀ⲃⲟⲗ ϧⲉⲛ Ⲙⲁⲣⲓⲁ: ⲁ̀ Ⲉⲗⲓⲥⲁⲃⲉⲧ ⲙⲓⲥⲓ ⲙ̀ⲡⲓⲡ̀ⲣⲟⲇⲣⲟⲙⲟⲥ.",
+"ar": "النور أشرق من مريم واليصابات ولدت السابق."
+}
+]
+},
+{
+"title": {
+"es": "Aspasmós Batos",
+"ar": "الأسبسمس الواطس"
+},
+"rows": [
+{
+"role": "text",
+"es": "",
+"cop": "Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓⲁⲅⲅⲉⲗⲟⲥ ⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛ̀ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ϫⲉ ⲭⲉⲣⲉ ⲑⲏⲉⲑⲙⲉϩ ⲛ̀ϩ̀ⲙⲟⲧ: ⲟⲩⲟϩ Ⲡϭⲟⲓⲥ ϣⲟⲡ ⲛⲉⲙⲉ.",
+"ar": "غبريال الملاك بشر العذراء قائلا افرحي يا ممتلئة نعمة الرب معك."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ Ⲡⲓⲙⲓⲥⲓ ⲉ̀ⲃⲟⲗ ϧⲉⲛ Ⲫⲓⲱⲧ ϧⲁϫⲱⲟⲩ ⲛ̀ⲛⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ: ⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ.",
+"ar": "الليلويا الليلويا الليلويا المولود من الآب قبل كل الدهور خلصنا وارحمنا."
+},
+{
+"role": "text",
+"es": "Santo, Santo, Santo…",
+"cop": "Ⲁⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ...",
+"ar": "قدوس قدوس قدوس..."
+}
+]
+},
+{
+"title": {
+"es": "Otro Aspasmós Batos",
+"ar": "أسبسمس واطس آخر"
+},
+"rows": [
+{
+"role": "text",
+"es": "El ángel puro Gabriel/ anunció a la Virgen/ y después le dio la paz y la fortaleció/ con estas palabras:",
+"cop": "Ⲡⲓⲁⲅⲅⲉⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲅⲁⲃⲣⲓⲏⲗ: ⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛ̀ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ⲙⲉⲛⲉⲛⲥⲁ ⲡⲓⲁⲥⲡⲁⲥⲙⲟⲥ ⲁϥⲧⲁϫⲣⲟ ⲙ̀ⲙⲟⲥ ϧⲉⲛ ⲡⲉϥⲥⲁϫⲓ.",
+"ar": "الملاك المقدس غبريال بشر العذراء وبعد السلام قواها بقوله."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ Ⲡⲓⲙⲓⲥⲓ...",
+"ar": "الليلويا الليلويا الليلويا المولود..."
+},
+{
+"role": "text",
+"es": "Santo, Santo, Santo…",
+"cop": "Ⲁⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ...",
+"ar": "قدوس قدوس قدوس..."
+}
+]
+},
+{
+"title": {
+"es": "Tercer Aspasmós Batos",
+"ar": "أسبسمس واطس ثالث"
+},
+"rows": [
+{
+"role": "text",
+"es": "Y Zacarías el sacerdote,/ tú le has anunciado/ el nacimiento del precursor/ Juan el Bautista.",
+"cop": "Ⲟⲩⲟϩ Ⲍⲁⲭⲁⲣⲓⲁⲥ ⲡⲓⲟⲩⲏⲃ: ⲛ̀ⲑⲟⲕ ⲁⲕϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛⲁϥ: ϧⲉⲛ ⲡ̀ϫⲓⲛⲙⲓⲥⲓ ⲙ̀ⲡⲓⲡ̀ⲣⲟⲇⲣⲟⲙⲟⲥ: Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥϯⲱⲙⲥ.",
+"ar": "وزكريا الكاهن، أنتَ بشرته بميلاد السابق، يوحنا المعمدان."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ Ⲡⲓⲙⲓⲥⲓ...",
+"ar": "الليلويا الليلويا الليلويا المولود..."
+},
+{
+"role": "text",
+"es": "Santo, Santo, Santo…",
+"cop": "Ⲁⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ...",
+"ar": "قدوس قدوس قدوس..."
+}
+]
+},
+{
+"title": {
+"es": "«Efempsha» (en la distribución)",
+"ar": "لحن إفئمبشا (وقت التوزيع)",
+"cop": "Ϥⲉⲙⲡ̀ϣⲁ"
+},
+"rows": [
+{
+"role": "text",
+"es": "",
+"cop": "Ϥⲉⲙⲡ̀ϣⲁ ⲅⲁⲣ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ: ⲟⲩⲟϩ ⲇⲓⲕⲉⲟⲛ ⲡⲉ: ⲉⲑⲣⲉⲛϩⲱⲥ ⲉ̀Ⲫⲛⲟⲩϯ ⲛ̀ⲧⲁⲫ̀ⲙⲏⲓ: Ⲡϭⲟⲓⲥ ⲫⲏⲉⲧϣⲟⲡ ϧⲉⲛ ⲧ̀ⲫⲉ.",
+"ar": "إنه لأمر مستحق بالحقيقة وعادل أن نسبح الإله الحقيقي الرب الكائن في السماء."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲡⲉϥⲣⲁⲛ ϩⲟⲗϫ ⲟⲩⲟϩ ⲉϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ: ϧⲉⲛ ⲣⲱⲟⲩ ⲛ̀ⲛⲏⲉⲑⲟⲩⲁⲃ: ⲉ̀ⲧⲉ ⲫⲁⲓ ⲡⲉ Ⲫⲛⲟⲩϯ Ⲫⲓⲱⲧ: ⲛⲉⲙ Ⲡϣⲏⲣⲓ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ.",
+"ar": "اسمه حلو ومبارك في أفواه القديسين أي الله الآب والابن والروح القدس."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲟⲩⲟϩ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛ̀ϯⲥⲉⲙⲛⲉ: Ⲙⲁⲣⲓⲁ ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ: ϯⲙⲁϩⲥ̀ⲛⲟⲩϯ ⲛ̀ⲥ̀ⲕⲏⲛⲏ: ⲡⲓⲁ̀ϩⲟ ⲛ̀ⲁ̀ⲗⲏⲑⲓⲛⲟⲥ.",
+"ar": "ونمجد العفيفة مريم والدة الإله القبة الثانية الكنز الحقيقي."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛⲱϣ ⲉ̀ⲃⲟⲗ ⲣⲏⲧⲱⲥ: ϧⲉⲛ ⲟⲩⲛⲓϣϯ ⲙ̀ⲙⲉⲧⲥⲁⲓⲉ̀: ϫⲉ ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ⲟⲩⲟϩ Ⲡϭⲟⲓⲥ ϣⲟⲡ ⲛⲉⲙⲉ.",
+"ar": "ونصرخ جاراً بعظم بهاء قائلين. السلام لك أيتها العذراء الرب معك."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ⲡ̀ⲥⲱϯ ⲛ̀Ⲁⲇⲁⲙ ⲛⲉⲙ Ⲉⲩⲁ: ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ⲡ̀ⲟⲩⲛⲟϥ ⲛ̀ⲛⲓⲅⲉⲛⲉⲁ̀.",
+"ar": "السلام لك أيتها العذراء خلاص آدم وحواء، السلام لفرح الأجيال."
+},
+{
+"role": "note",
+"es": "Se continúa con la Salmodia.",
+"cop": "",
+"ar": "ثم يكملون من الابصلمودية"
+}
+]
+}
+]
+}
