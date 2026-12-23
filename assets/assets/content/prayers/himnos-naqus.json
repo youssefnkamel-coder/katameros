@@ -1,0 +1,163 @@
+{
+"id": "himnos-naqus",
+"service": "himnos",
+"sample": false,
+"title": {
+"es": "Versos de los platillos en las fiestas",
+"ar": "ترتيب أرباع الناقوس الفرايحي"
+},
+"sections": [
+{
+"title": {
+"es": "Orden de los versos de los platillos en las fiestas",
+"ar": "ترتيب أرباع الناقوس الفرايحي"
+},
+"rows": [
+{
+"role": "note",
+"es": "En las fiestas del Señor, el Nayruz y las dos fiestas de la Cruz, los versos de los platillos se dicen en este orden:",
+"cop": "",
+"ar": "في الاعياد السيدية وعيد النيروز وعيدي الصليب تقال أرباع الناقوس كالترتيب التالي:"
+},
+{
+"role": "note",
+"es": "La introducción: Ⲁⲙⲱⲓⲛⲓ en los días Adam o Ⲧⲉⲛⲟⲩⲱϣⲧ en los días Batos.",
+"cop": "",
+"ar": "المقدمة سواء Ⲁⲙⲱⲓⲛⲓ في الايام الآدام أو Ⲧⲉⲛⲟⲩⲱϣⲧ في الايام الواطس."
+},
+{
+"role": "note",
+"es": "Los versos propios de la fiesta.",
+"cop": "",
+"ar": "الارباع الخاصة بالعيد."
+},
+{
+"role": "note",
+"es": "Los versos de la Virgen.",
+"cop": "",
+"ar": "الارباع الخاصة بالسيدة العذراء."
+},
+{
+"role": "note",
+"es": "El verso propio de la iglesia.",
+"cop": "",
+"ar": "الربع الخاص بالكنيسة."
+},
+{
+"role": "note",
+"es": "Se concluye con estos versos:",
+"cop": "",
+"ar": "ثم تختم بهذه الارباع."
+},
+{
+"role": "text",
+"es": "Jesucristo es el mismo ayer y hoy y siempre; con una sola hipóstasis. Nos postramos ante Él y lo glorificamos.",
+"cop": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲛ̀ⲥⲁϥ ⲛⲉⲙ ⲫⲟⲟⲩ: ⲛ̀ⲑⲟϥ ⲛ̀ⲑⲟϥ ⲡⲉ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ: ϧⲉⲛ ⲟⲩϩⲩⲡⲟⲥⲧⲁⲥⲓⲥ ⲛ̀ⲟⲩⲱⲧ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟϥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁϥ.",
+"ar": "يسوع المسيح هو هو أمس واليوم وإلى الأبد. اقنومٍ واحدٍ. نسجد له ونمجده."
+},
+{
+"role": "text",
+"es": "Rey de la paz, concédenos tu paz. Establece entre nosotros tu paz y perdona nuestros pecados.",
+"cop": "Ⲡⲟⲩⲣⲟ ⲛ̀ⲧⲉ ϯϩⲓⲣⲏⲛⲏ: ⲙⲟⲓ ⲛⲁⲛ ⲛ̀ⲧⲉⲕϩⲓⲣⲏⲛⲏ: ⲥⲉⲙⲛⲓ ⲛⲁⲛ ⲛ̀ⲧⲉⲕϩⲏⲣⲏⲛⲏ: ⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+"ar": "يا ملكَ السلام، أعطنا سلامك، قرر لنا سلامك واغفر لنا خطايانا."
+},
+{
+"role": "text",
+"es": "Esparce a los enemigos de la Iglesia y fortifícala, para que no se sacuda nunca.",
+"cop": "Ϫⲱⲣ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲓϫⲁϫⲓ: ⲛ̀ⲧⲉ ϯⲉⲕⲕ̀ⲗⲏⲥⲓⲁ: ⲁ̀ⲣⲓⲥⲟⲃⲧ ⲉ̀ⲣⲟⲥ: ⲛ̀ⲛⲉⲥⲕⲓⲙ ϣⲁ ⲉ̀ⲛⲉϩ.",
+"ar": "فرق أعداءَ الكنيسةِ وحصنها فلا تتزعزع إلى الأبد."
+},
+{
+"role": "text",
+"es": "Emmanuel, nuestro Dios, está ahora entre nosotros, en la gloria de su Padre y el Espíritu Santo.",
+"cop": "Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ Ⲡⲉⲛⲛⲟⲩϯ: ϧⲉⲛ ⲧⲉⲛⲙⲏϯ ϯⲛⲟⲩ: ϧⲉⲛ ⲡ̀ⲱ̀ⲟⲩ ⲛ̀ⲧⲉ Ⲡⲉϥⲓⲱⲧ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ.",
+"ar": "عمانوئيل إلهنا في وسطنا الآن، بمجدِ أبيه والروحِ القدس."
+},
+{
+"role": "text",
+"es": "Que nos bendiga a todos, purifique nuestros corazones y sane las enfermedades de nuestras almas y nuestros cuerpos.",
+"cop": "Ⲛⲧⲉϥⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲛ ⲧⲏⲣⲉⲛ: ⲛ̀ⲧⲉϥⲧⲟⲩⲃⲟ ⲛ̀ⲛⲉⲛϩⲏⲧ ⲛ̀ⲧⲉϥⲧⲁⲗϭⲟ ⲛ̀ⲛⲓϣⲱⲛⲓ: ⲛ̀ⲧⲉ ⲛⲉⲛⲯⲩⲭⲏ ⲛⲉⲙ ⲛⲉⲛⲥⲱⲙⲁ.",
+"ar": "ليباركنا كلَّنا ويطهر قلوبَنا، ويشفي أمراضَ نفوسِنا وأجسادِنا."
+},
+{
+"role": "text",
+"es": "Nos postramos ante Ti, Cristo, junto con tu Padre bueno y el Espíritu Santo, porque (viniste) y nos salvaste.",
+"cop": "Ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ϫⲉ)ⲁⲕⲓ̀( ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ.",
+"ar": "نسجدُ لكَ أيها المسيح مع أبيكَ الصالح والروح القدس لأنكَ (أتيتَ) وخلصتنا."
+},
+{
+"role": "note",
+"es": "En la Prima de Navidad, Epifanía y Resurrección, los versos festivos de los platillos se dicen en este orden:",
+"cop": "",
+"ar": "في باكر أعياد الميلاد والغطاس والقيامة تقال أرباع الناقوس الفرايحي كالترتيب التالي:"
+},
+{
+"role": "note",
+"es": "La introducción Ⲧⲉⲛⲟⲩⲱϣⲧ, primera parte de la Doxología Adam de Prima, hasta el verso Ϩⲓⲧⲉⲛ ⲛⲟⲩⲉⲩⲭⲏ.",
+"cop": "",
+"ar": "المقدمة Ⲧⲉⲛⲟⲩⲱϣⲧ وهي القطعة الاولى من ذكصولوجية باكر آدام حتى الربع Ϩⲓⲧⲉⲛ ⲛⲟⲩⲉⲩⲭⲏ."
+},
+{
+"role": "note",
+"es": "Los versos propios de la fiesta.",
+"cop": "",
+"ar": "الارباع الخاصة بالعيد."
+},
+{
+"role": "note",
+"es": "El verso propio de la iglesia.",
+"cop": "",
+"ar": "الربع الخاص بالكنيسة."
+},
+{
+"role": "note",
+"es": "Luego Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲛ̀ⲥⲁϥ y Ⲡⲟⲩⲣⲟ, como antes.",
+"cop": "",
+"ar": "ثم Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲛ̀ⲥⲁϥ و Ⲡⲟⲩⲣⲟ كما سبق."
+},
+{
+"role": "note",
+"es": "Desde la Resurrección hasta Pentecostés:",
+"cop": "",
+"ar": "وفي الفترة ما بين عيد القيامة إلى عيد العنصرة:"
+},
+{
+"role": "note",
+"es": "Los versos de la Resurrección, la Ascensión o Pentecostés, según el tiempo.",
+"cop": "",
+"ar": "ارباع القيامة أو الصعود أو العنصرة (حسب الفترة)"
+},
+{
+"role": "note",
+"es": "Ⲁⲛⲟⲛ ϧⲁ ⲛⲓⲗⲁⲟⲥ y ⲟⲩⲟⲛ ⲟⲩϩⲉⲗⲡⲓⲥ, de la introducción de los días Adam, o Ⲭⲉⲣⲉ ϯⲉⲕⲕ̀ⲗⲏⲥⲓⲁ, de la introducción de los días Batos.",
+"cop": "",
+"ar": "Ⲁⲛⲟⲛ ϧⲁ ⲛⲓⲗⲁⲟⲥ وⲟⲩⲟⲛ ⲟⲩϩⲉⲗⲡⲓⲥ من مقدمة الايام الادام أو Ⲭⲉⲣⲉ ϯⲉⲕⲕ̀ⲗⲏⲥⲓⲁ من مقدمة الايام الواطس."
+},
+{
+"role": "note",
+"es": "Los versos de la Virgen.",
+"cop": "",
+"ar": "الارباع الخاصة بالسيدة العذراء."
+},
+{
+"role": "note",
+"es": "El verso del arcángel Miguel propio de la Resurrección.",
+"cop": "",
+"ar": "ربع الملاك ميخائيل الخاص بالقيامة."
+},
+{
+"role": "note",
+"es": "El verso propio de la iglesia.",
+"cop": "",
+"ar": "الربع الخاص بالكنيسة."
+},
+{
+"role": "note",
+"es": "Luego Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲛ̀ⲥⲁϥ y Ⲡⲟⲩⲣⲟ, como antes.",
+"cop": "",
+"ar": "ثم Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲛ̀ⲥⲁϥ و Ⲡⲟⲩⲣⲟ كما سبق."
+}
+]
+}
+]
+}

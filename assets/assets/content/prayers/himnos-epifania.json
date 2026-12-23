@@ -1,0 +1,339 @@
+{
+"id": "himnos-epifania",
+"service": "himnos",
+"sample": false,
+"title": {
+"es": "Himnos de la Epifanía",
+"ar": "ألحان عيد الغطاس"
+},
+"sections": [
+{
+"title": {
+"es": "Versos de los platillos",
+"ar": "أرباع الناقوس"
+},
+"rows": [
+{
+"role": "text",
+"es": "Este es mi Hijo amado, de quien me complazco que hizo mi voluntad, escuchádlo, porque Él es el vivificante.",
+"cop": "Ϫⲉ ⲫⲁⲓ ⲡⲉ ⲡⲁϣⲏⲣⲓ ⲡⲁⲙⲉⲛⲣⲓⲧ: ⲉ̀ⲧⲁ ⲧⲁⲯⲩⲭⲏ ϯⲙⲁϯ ⲛ̀ϧⲏⲧϥ: ⲁϥⲉⲣⲡⲁⲟⲩⲱϣ ⲥⲱⲧⲉⲙ ⲛ̀ⲥⲱϥ: ϫⲉ ⲛ̀ⲑⲟϥ ⲡⲉ ⲡⲓⲣⲉϥⲧⲁⲛϧⲟ.",
+"ar": "هذا هو إبني حبيبي، الذي سُرت به نفسي، وصنع مشيئتي – له اسمعوا- لأنه هو المحيي."
+},
+{
+"role": "text",
+"es": "Alégrate como los corderos, ¡oh Jordán y su páramo!, porque el cordero vino a ti, que lleva el pecado del mundo.",
+"cop": "Ⲑⲉⲗⲏⲗ ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ϩⲁⲛϩⲓⲏⲃ: ⲱ̀ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ ⲛⲉⲙ ⲡⲉϥⲇ̀ⲣⲓⲙⲟⲥ: ϫⲉ ⲁϥⲓ̀ ϣⲁⲣⲟⲕ ⲛ̀ϫⲉ ⲡⲓϩⲓⲏⲃ: ⲫⲏⲉⲧⲱ̀ⲗⲓ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
+"ar": "تهلل مثل الحملان، أيها الاردن وبريته، لأنه جاءك الحمل، الذي يرفع خطيئة العالم."
+},
+{
+"role": "note",
+"es": "Se dicen los versos de la Señora Virgen y se continúa con los versos de Juan el Bautista.",
+"cop": "",
+"ar": "ثم يقال الارباع الخاصة بالسيدة العذراء ويكملون بالارباع الخاصة بيوحنا المعمدان."
+},
+{
+"role": "text",
+"es": "El nombre de orgullo es tu nombre, el pariente de Emmanuel. Tú eres grande, entre todos los santos, ¡oh Juan el Bautista!.",
+"cop": "Ⲟⲩⲣⲁⲛ ⲛ̀ϣⲟⲩϣⲟⲩ ⲡⲉ ⲡⲉⲕⲣⲁⲛ: ⲱ̀ ⲡⲓⲥⲩⲅⲅⲉⲛⲏⲥ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ: ⲛ̀ⲑⲟⲕ ⲟⲩⲛⲓϣϯ ϧⲉⲛ ⲛⲏⲉⲑⲟⲩⲁⲃ ⲧⲏⲣⲟⲩ: Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥϯⲱⲙⲥ.",
+"ar": "اسم فخر هو اسمك، يا نسيب عمانوئيل. أنت عظيم في جميع القديسين، يا يوحنا المعمدان."
+},
+{
+"role": "text",
+"es": "Salve a Juan, el gran precursor; salve al sacerdote, el pariente de Emmanuel.",
+"cop": "Ⲭⲉⲣⲉ Ⲓⲱⲁⲛⲛⲏⲥ: ⲡⲓⲛⲓϣϯ ⲙ̀ⲡ̀ⲣⲟⲇⲣⲟⲙⲟⲥ: ⲭⲉⲣⲉ ⲡⲓⲟⲩⲏⲃ: ⲡ̀ⲥⲩⲅⲅⲉⲛⲏⲥ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ.",
+"ar": "السلام ليوحنا، السابق العظيم. السلام للكاهن، نسيب عمانوئيل."
+}
+]
+},
+{
+"title": {
+"es": "Doxología",
+"ar": "الذكصولوجية"
+},
+"rows": [
+{
+"role": "text",
+"es": "En aquel tiempo, llenó nuestra boca de gozo y nuestra lengua de júbilo, porque nuestro Señor Jesucristo fue bautizado por Juan.",
+"cop": "Ⲧⲟⲧⲉ ⲣⲱⲛ ⲁϥⲙⲟϩ ⲛ̀ⲣⲁϣⲓ: ⲟⲩⲟϩ ⲡⲉⲛⲗⲁⲥ ϧⲉⲛ ⲟⲩⲑⲉⲗⲏⲗ: ϫⲉ Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲁϥϭⲓⲱⲙⲥ ϩⲓⲧⲉⲛ Ⲓⲱⲁⲛⲛⲏⲥ.",
+"ar": "حينئذ امتلأ فمنا فرحاً، ولساننا تهليلاً، لان ربنا يسوع المسيح، إعتمد من يوحنا."
+},
+{
+"role": "text",
+"es": "De verdad, el cielo y la tierra están llenos de tu dignidad, ¡oh Señor!, de mano poderosa y brazo salvador.",
+"cop": "Ⲁⲗⲏⲑⲱⲥ ⲧ̀ⲫⲉ ⲛⲉⲙ ⲡ̀ⲕⲁϩⲓ: ⲙⲉϩ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲡⲉⲕⲧⲁⲓⲟ: ⲱ̀ Ⲡϭⲟⲓⲥ ⲫⲁ ϯϫⲓϫ ⲉⲧⲁ̀ⲙⲁϩⲓ: ⲛⲉⲙ ⲡⲓϣⲱⲃϣ ⲛ̀ⲣⲉϥⲧⲟⲩϫⲟ.",
+"ar": "بالحقيقة السماء والأرض، مملوءتان من كرامتك، أيها الرب ذو اليد العزيزة، والذراع المنقذة."
+},
+{
+"role": "text",
+"es": "Porque el Señor vino y fue bautizado para nuestros pecados. Él nos libró y nos salvo con gran compasión.",
+"cop": "Ϫⲉ Ⲡϭⲟⲓⲥ ⲁϥⲓ̀ ⲟⲩⲟϩ ⲁϥϭⲓⲱⲙⲥ: ⲉⲑⲃⲉ ⲛⲉⲛⲛⲟⲃⲓ ⲁ̀ⲛⲟⲛ ϩⲱⲛ: ⲁϥⲧⲟⲩϫⲟⲛ ⲁϥⲥⲱϯ ⲙ̀ⲙⲙⲟⲛ: ϧⲉⲛ ⲟⲩⲛⲓϣϯ ⲙ̀ⲙⲉⲧϣⲱⲛϩⲏⲧ.",
+"ar": "لأن الرب أتى واعتمد، من أجل خطايانا نحن أيضاً، وانقذنا وخلصنا، برأفة عظيمة."
+},
+{
+"role": "text",
+"es": "David, venga hoy entre nosotros, para proclamar la dignidad de esta fiesta, la voz del Señor sobre las aguas, el Dios de la gloria ha tronado.",
+"cop": "Ⲇⲁⲩⲓⲇ ⲁ̀ⲙⲟⲩ ⲧⲉⲛⲙⲏϯ ⲙ̀ⲫⲟⲟⲩ: ⲉⲑⲣⲉⲕϫⲱ ⲙ̀ⲡ̀ⲧⲁⲓⲟ ⲙ̀ⲡⲁⲓϣⲁⲓ: ϫⲉ ⲡ̀ϧ̀ⲣⲱⲟⲩ ⲙ̀Ⲡϭⲟⲓⲥ ϩⲓϫⲉⲛ ⲛⲓⲙⲱⲟⲩ: Ⲫⲛⲟⲩϯ ⲛ̀ⲧⲉ ⲡ̀ⲱ̀ⲟⲩ ⲁϥⲉⲣϧⲁⲣⲁⲃⲁⲓ.",
+"ar": "تعال يا داود في وسطنا اليوم، لتنطق بكرامة هذا العيد، صوت الرب على المياه، إله المجد أرعد."
+},
+{
+"role": "text",
+"es": "Isaías lo llamó, voz del que grita en el páramo, sigue el camino.",
+"cop": "Ⲏⲥⲁⲏ̀ⲁⲥ ⲁϥⲙⲟⲩϯ ⲉ̀ⲣⲟϥ: ϫⲉ ⲡ̀ϧ̀ⲣⲱⲟⲩ ⲙ̀ⲡⲉⲧⲱϣ ⲉ̀ⲃⲟⲗ: ϩⲓ ⲛⲓϣⲁϥⲉⲩ ϧⲉⲛ ⲟⲩⲟⲩⲛⲟϥ: ⲉ̀ⲡⲓⲃⲓⲟⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ.",
+"ar": "أشعياء دعاه، الصوت الصارخ، بفرحٍ في البراري، للسعي الكامل."
+},
+{
+"role": "text",
+"es": "El mar vio y escapó y el Jordán se apartó. ¿Por qué huiste oh mar? Afírmate para que te bendiga.",
+"cop": "Ⲫⲓⲟⲙ ⲁϥⲛⲁⲩ ⲟⲩⲟϩ ⲁϥⲫⲱⲧ: ⲁ̀ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ ⲕⲟⲧϥ ⲉ̀ⲫⲁϩⲟⲩ: ⲟⲩⲡⲉⲧϣⲟⲡ ⲫ̀ⲓⲟⲙ ϫⲉ ⲁⲕⲫⲱⲧ: ⲙⲁⲧⲁϫⲣⲟⲕ ϩⲓⲛⲁ ⲛ̀ⲧⲉⲕϭⲓⲥ̀ⲙⲟⲩ.",
+"ar": "البحر رأي فهرب، والأردن رجع إلى الخلف، مالك أيها البحر هربت، أثبت لكي تتبارك."
+},
+{
+"role": "text",
+"es": "Estas son las aguas que vieron el Creador y Formador, tuvieron miedo, estuvieron confusas y preocupadas.",
+"cop": "Ⲏⲡⲡⲉ ⲁⲩⲛⲁⲩ ⲛ̀ϫⲉ ⲛⲓⲙⲱⲟⲩ: ⲉ̀ⲡⲓⲇⲏⲙⲓⲟⲩⲣⲅⲟⲥ ⲛ̀ⲣⲉϥⲥⲱⲛⲧ: ⲁϥⲉⲣϩⲟϯ ⲟⲩⲟϩ ⲁϥⲧⲁϩⲱⲟⲩ: ⲛ̀ϫⲉ ⲟⲩϣ̀ⲑⲟⲣⲑⲉⲣ ⲛⲉⲙ ⲟⲩⲧⲱⲙⲧ.",
+"ar": "هوذا المياه قد رأت، الخالق الجابل، فخافت وادركها، الاضطراب والحيرة."
+},
+{
+"role": "text",
+"es": "Alegraos, oh montes y colinas, bosques y cedros frente a la cara del rey, que creó los espíritus.",
+"cop": "Ⲣⲁϣⲓ ⲛⲓⲧⲱⲟⲩ ⲛⲉⲙ ⲛⲓⲕⲁⲗⲁⲙⲫⲱⲟⲩ: ⲡⲓⲓⲁϩϣ̀ϣⲏⲛ ⲛⲉⲙ ⲛⲓϣⲉⲛⲥⲓϥⲓ: ⲉ̀ⲃⲟⲗ ϧⲁ ⲧ̀ϩⲏ ⲙ̀ⲡ̀ϩⲟ ⲙ̀ⲡ̀ⲟⲩⲣⲟ: ⲫⲏⲉ̀ⲧⲁϥⲑⲁⲙⲓⲟ ⲛ̀ⲛⲓⲛⲓϥⲓ.",
+"ar": "افرحي أيتها الجبال والآكام، والغياض والأرز، من قدام وجه الملك، الذي خلق الأنفس."
+},
+{
+"role": "text",
+"es": "Santo eres Tú, oh Señor Santo. Santo oh Señor Jesucristo. La Gloria te es debida, junto con su Padre y el Paraclito.",
+"cop": "Ⲭⲟⲩⲁⲃ Ⲡϭⲟⲓⲥ ⲟⲩⲟϩ ⲭ̀ⲟⲩⲁⲃ: ⲭ̀ⲟⲩⲁⲃ Ⲡϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲡⲓⲱ̀ⲟⲩ ϥ̀ⲉⲣϣⲁⲩ ⲛⲁϥ ⲛⲉⲙ Ⲡⲉϥⲓⲱⲧ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ.",
+"ar": "قدوس أنتَ أيها الرب وقدوس، قدوس أيها الرب يسوع المسيح. المجد يليق به مع أبيه، والروح المعزي."
+},
+{
+"role": "text",
+"es": "Por eso, nosotros ricos, de regalos perfectos, cantamos con fe y diciendo aleluya.",
+"cop": "Ⲉⲑⲃⲉ ⲫⲁⲓ ⲧⲉⲛⲟⲓ ⲛ̀ⲣⲁⲙⲁⲟ̀: ϧⲉⲛ ⲛⲓⲁ̀ⲅⲁⲑⲟⲛ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ϧⲉⲛ ⲟⲩⲛⲁϩϯ ⲧⲉⲛⲉⲣⲯⲁⲗⲓⲛ: ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ ϫⲉ ⲁ̅ⲗ̅.",
+"ar": "من أجل هذا نحن أغنياء، بالخيرات الكاملة، وبإيمان نرتل، قائلين الليلويا."
+},
+{
+"role": "text",
+"es": "Aleluya, aleluya, aleluya, aleluya. Jesucristo, hijo de Dios, fue bautizado en el Jordán.",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁ̅ⲗ̅ ⲁ̅ⲗ̅ ⲁ̅ⲗ̅: Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ: ⲁϥϭⲓⲱⲙⲥ ϧⲉⲛ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ.",
+"ar": "الليلويا الليلويا، الليلويا الليلويا. يسوع المسيح ابن الله إعتمد في الأردن."
+},
+{
+"role": "text",
+"es": "Éste al que le son debidos la Gloria, junto con su Padre Bueno y el Espíritu Santo, ahora y para siempre.",
+"cop": "Ⲫⲁⲓ ⲉ̀ⲣⲉ ⲡⲓⲱ̀ⲟⲩ ⲉⲣⲡ̀ⲣⲉⲡⲓ ⲛⲁϥ: ⲛⲉⲙ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ⲓⲥϫⲉⲛ ϯⲛⲟⲩ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ.",
+"ar": "هذا الذي ينبغي له المجد، مع أبيه الصالح، والروح القدس، من الآن وإلى الأبد."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta del Salmo",
+"ar": "مرد المزمور"
+},
+"rows": [
+{
+"role": "text",
+"es": "Aleluya, aleluya. Jesucristo Hijo de Dios, fue bautizado en el Jordán.",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁ̅ⲗ̅ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ: ⲁϥϭⲓⲱⲙⲥ ϧⲉⲛ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ: ⲁ̅ⲗ̅ ⲁ̅ⲗ̅",
+"ar": "الليلويا الليلويا يسوع المسيح ابن الله اعتمد في الأردن."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta del Evangelio",
+"ar": "مرد الإنجيل"
+},
+"rows": [
+{
+"role": "text",
+"es": "Éste es el cordero de Dios, que lleva el pecado del mundo, que vino con el cuerno de la Salvación para su pueblo.",
+"cop": "Ⲫⲁⲓ ⲡⲉ ⲡⲓϩⲓⲏⲃ ⲛ̀ⲧⲉ Ⲫⲛⲟⲩϯ: ⲫⲏⲉⲧⲱ̀ⲗⲓ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ: ⲫⲏⲉ̀ⲧⲁϥⲓ̀ⲛⲓ ⲛ̀ⲟⲩⲧⲁⲡ ⲛ̀ⲥⲱϯ: ⲉⲑⲣⲉϥⲛⲟϩⲉⲙ ⲙ̀ⲡⲉϥⲗⲁⲟⲥ.",
+"ar": "هذا هو حمل الله حامل خطية العالم الذي جاء بقرن خلاص ليخلص شعبه."
+},
+{
+"role": "text",
+"es": "Aleluya (4). Jesucristo Hijo de Dios, fue bautizado en el Jordán.",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (4): Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ: ⲁϥϭⲓⲱⲙⲥ ϧⲉⲛ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ.",
+"ar": "الليلويا (4) يسوع المسيح ابن الله اعتمد في الأردن."
+},
+{
+"role": "text",
+"es": "A Él le es debida la Gloria, junto con su Padre Bueno y el Espíritu Santo, ahora y para siempre.",
+"cop": "Ⲫⲁⲓ ⲉ̀ⲣⲉ ⲡⲓⲱ̀ⲟⲩ ⲉⲣⲡ̀ⲣⲉⲡⲓ ⲛⲁϥ: ⲛⲉⲙ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ⲓⲥϫⲉⲛ ϯⲛⲟⲩ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ.",
+"ar": "هذا الذي ينبغي له المجد مع أبيه الصالح والروح القدس الآن وكل أوان."
+}
+]
+},
+{
+"title": {
+"es": "Final del servicio",
+"ar": "نهاية الخدمة"
+},
+"rows": [
+{
+"role": "text",
+"es": "¡Oh, Hijo de Dios!, quien fuiste bautizado en el Jordán, ¡sálvanos y ten piedad de nosotros! (...)",
+"cop": "Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ ⲫⲏⲉ̀ⲧⲁϥϭⲓⲱⲙⲥ ϧⲉⲛ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ: ⲥⲱϯ...",
+"ar": "الذي اعتمد في الأردن. خلصنا...."
+}
+]
+},
+{
+"title": {
+"es": "Hitenis (por las intercesiones) (después de los ángeles)",
+"ar": "الهيتينيات (بعد الملائكة)"
+},
+"rows": [
+{
+"role": "text",
+"es": "Por las intercesiones del pariente de Emmanuel, Juan hijo de Zacarías, ¡oh, Señor!, concédenos el perdón de nuestros pecados.",
+"cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲥⲩⲅⲅⲉⲛⲏⲥ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁⲭⲁⲣⲓⲁⲥ: Ⲡϭⲟⲓⲥ...",
+"ar": "بشفاعات نسيب عمانوئيل، يوحنا إبن زكريا، يارب..."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta de los Hechos",
+"ar": "مرد الإبركسيس"
+},
+"rows": [
+{
+"role": "text",
+"es": "Éste es mi Hijo amado, en quien me complazco que hizo mi voluntad. Escuchadlo, porque Él es el vivificante.",
+"cop": "Ϫⲉ ⲫⲁⲓ ⲡⲉ ⲡⲁϣⲏⲣⲓ ⲡⲁⲙⲉⲛⲣⲓⲧ: ⲉ̀ⲧⲁ ⲧⲁⲯⲩⲭⲏ ϯⲙⲁϯ ⲛ̀ϧⲏⲧϥ: ⲁϥⲉⲣⲡⲁⲟⲩⲱϣ ⲥⲱⲧⲉⲙ ⲛ̀ⲥⲱϥ: ϫⲉ ⲛ̀ⲑⲱϥ ⲡⲉ ⲡⲓⲣⲉϥⲧⲁⲛϧⲟ.",
+"ar": "هذا هو ابني الحبيب الذي به سرت نفسي وصنع مشيئتي اسمعوا له لأنه هو المحيي."
+}
+]
+},
+{
+"title": {
+"es": "Otra respuesta de los Hechos",
+"ar": "مرد إبركسيس آخر"
+},
+"rows": [
+{
+"role": "text",
+"es": "Salve a Juan, el gran precursor; salve al sacerdote, el pariente de Emmanuel.",
+"cop": "Ⲭⲉⲣⲉ Ⲓⲱⲁⲛⲛⲏⲥ: ⲡⲓⲛⲓϣϯ ⲙ̀ⲡ̀ⲣⲟⲇⲣⲟⲙⲟⲥ: ⲭⲉⲣⲉ ⲡⲓⲟⲩⲏⲃ: ⲡ̀ⲥⲩⲅⲅⲉⲛⲏⲥ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ.",
+"ar": "السلام ليوحنا، السابق العظيم. السلام للكاهن، نسيب عمانوئيل."
+}
+]
+},
+{
+"title": {
+"es": "«Uran enshushu» (El nombre de orgullo) (después de los Hechos)",
+"ar": "لحن أوران إنشوشو (بعد الإبركسيس)",
+"cop": "Ⲟⲩⲣⲁⲛ ⲛ̀ϣⲟⲩϣⲟⲩ"
+},
+"rows": [
+{
+"role": "text",
+"es": "Nombre de orgullo es tu nombre, oh pariente de Emmanuel!, tú eres grande entre todos los santos, oh Juan el Bautista.",
+"cop": "Ⲟⲩⲣⲁⲛ ⲛ̀ϣⲟⲩϣⲟⲩ ⲡⲉ ⲡⲉⲕⲣⲁⲛ: ⲱ̀ ⲡⲓⲥⲩⲅⲅⲉⲛⲏⲥ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ: ⲛ̀ⲑⲟⲕ ⲟⲩⲛⲓϣϯ ϧⲉⲛ ⲛⲏⲉⲑⲟⲩⲁⲃ ⲧⲏⲣⲟⲩ: Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥϯⲱⲙⲥ.",
+"ar": "اسم فخر هو اسمك، يا نسيب عمانوئيل. أنت عظيم في جميع القديسين، يا يوحنا المعمدان."
+},
+{
+"role": "text",
+"es": "Tú eres más exaltad que los patriarcas y mas honrado que los profetas, porque no hay quien se te parezca entre los nacidos de mujeres.",
+"cop": "Ⲕϭⲟⲥⲓ ⲉ̀ⲛⲓⲡⲁⲧⲣⲓⲁⲭⲏⲥ: ⲕ̀ⲧⲁⲓⲏⲟⲩⲧ ⲉ̀ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ϫⲉ ⲙ̀ⲡⲉⲟⲩⲟⲛ ⲧⲱⲛϥ ϧⲉⲛ ⲛⲓϫⲓⲛⲙⲓⲥⲓ: ⲛ̀ⲧⲉ ⲛⲓϩⲓⲟ̀ⲙⲓ ⲉϥⲟ̀ⲛⲓ ⲙ̀ⲙⲟⲕ.",
+"ar": "أنت مرتفع أكثر من رؤساء الآباء ومكرم أكثر من الأنبياء لأنه لم يقم في مواليد النساء من يشبهك."
+},
+{
+"role": "text",
+"es": "Venid y escuchad al sabio, lengua de oro, Teodosio, proclama la dignidad del Precursor, Juan el Bautista.",
+"cop": "Ⲁⲙⲱⲓⲛⲓ ⲥⲱⲧⲉⲙ ⲉ̀ⲡⲓⲥⲟⲫⲟⲥ: ⲡⲓⲗⲁⲥ ⲛ̀ⲛⲟⲩⲃ Ⲑⲉⲟ̀ⲇⲟⲥⲓⲟⲥ: ⲉϥϫⲱ ⲙ̀ⲡ̀ⲧⲁⲓⲟ ⲙ̀ⲡⲓⲃⲁⲡⲧⲓⲥⲧⲏⲥ: Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥϯⲱⲙⲥ.",
+"ar": "تعالوا اسمعوا الحكيم، لسان الذهب تاؤدوسيوس، ينطق بكرامة السابق يوحنا المعمدان."
+}
+]
+},
+{
+"title": {
+"es": "«Pachois» (Mi Señor)",
+"ar": "لحن باشويس",
+"cop": "Ⲡⲁϭⲟⲓⲥ"
+},
+"rows": [
+{
+"role": "text",
+"es": "¡Oh mi Señor Jesucristo!, quien fuiste bautizado en el Jordán, purifica nuestros corazones de la mancha del pecado.",
+"cop": "Ⲡⲁϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲫⲏⲉ̀ⲧⲁϥϭⲓⲱⲙⲥ ϧⲉⲛ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ: ⲉⲕⲉ̀ⲧⲟⲩⲃⲟ ⲛ̀ⲛⲉⲛⲯⲩⲭⲏ: ⲉ̀ⲃⲟⲗϩⲁ ⲡ̀ⲑⲱⲗⲉⲃ ⲛ̀ⲧⲉ ⲫ̀ⲛⲟⲃⲓ.",
+"ar": "يا ربي يسوع المسيح الذي اعمتد في الاردن طهر قلوبنا من دَنس الخطية."
+},
+{
+"role": "text",
+"es": "Los querubines, los serafines, los ángeles, los arcángeles, los principados, las autoridades, los tronos y las dominaciones.",
+"cop": "Ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ ⲛⲉⲙ ⲛⲓⲥⲉⲣⲁⲫⲓⲙ: ⲛⲓⲁⲅⲅⲉⲗⲟⲥ ⲛⲉⲙ ⲛⲓⲁⲣⲭⲓⲁⲅⲅⲉⲗⲟⲥ: ⲛⲓⲥⲧⲣⲁⲧⲓⲁ ⲛⲉⲙ ⲛⲓⲉⲝⲟⲩⲥⲓⲁ: ⲛⲓⲑ̀ⲣⲟⲛⲟⲥ ⲛⲓⲙⲉⲧϭⲟⲓⲥ ⲛⲓϫⲟⲙ.",
+"ar": "الشيروبيم والسيرافيم الملائكة ورؤساء الملائكة والعساكر والسلاطين والكراسي والربوبيات."
+},
+{
+"role": "text",
+"es": "Proclaman diciendo: “¡Gloria a Dios en las alturas, y en la tierra paz, a los hombres de buena voluntad!”.",
+"cop": "Ⲉⲩⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ ϫⲉ ⲟⲩⲱ̀ⲟⲩ ⲙ̀Ⲫⲛⲟⲩϯ ϧⲉⲛ ⲛⲏⲉⲧϭⲟⲥⲓ ⲛⲉⲙ ⲟⲩϩⲓⲣⲏⲛⲏ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ: ⲛⲉⲙ ⲟⲩϯⲙⲁϯ ϧⲉⲛ ⲛⲓⲣⲱⲙⲓ.",
+"ar": "صارخين قائلين المجد لله في الأعالي وعلي الأرض السلام وفي الناس المسرة."
+}
+]
+},
+{
+"title": {
+"es": "Aspasmós Adam",
+"ar": "الأسبسمس الآدام"
+},
+"rows": [
+{
+"role": "text",
+"es": "",
+"cop": "Ϩⲏⲡⲡⲉ ⲁϥⲉⲣⲙⲉⲑⲣⲉ ⲛ̀ϫⲉ Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲃⲁⲡⲧⲓⲥⲧⲏⲥ: ϫⲉ ⲁⲓϯⲱⲙⲥ ⲙ̀Ⲡϭⲟⲓⲥ ϧⲉⲛ ⲛⲓⲙⲱⲟⲩ ⲛ̀ⲧⲉ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ",
+"ar": "ها قد شهد يوحنا الصابغ اني عمدت الرب في مياه الأردن."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲟⲩⲟϩ ⲁⲓⲥⲱⲧⲉⲙ ⲉ̀ⲧ̀ⲥ̀ⲙⲏ ⲛ̀ⲧⲉ Ⲫⲓⲱⲧ ⲉⲥⲱϣ ⲉ̀ⲃⲟⲗ: ϫⲉ ⲫⲁⲓ ⲡⲉ ⲡⲁϣⲏⲣⲓ ⲡⲁⲙⲉⲛⲣⲓⲧ ⲉ̀ⲧⲁⲓϯⲙⲁϯ ⲛ̀ϧⲏⲧϥ.",
+"ar": "وسمعت صوت الآب صارخا أن هذا هو ابني الحبيب الذي به سررت."
+}
+]
+},
+{
+"title": {
+"es": "Aspasmós Batos",
+"ar": "الأسبسمس الواطس"
+},
+"rows": [
+{
+"role": "text",
+"es": "Alégrate como los corderos, ¡oh Jordán y su páramo!, porque el cordero vino a ti, que lleva el pecado del mundo.",
+"cop": "Ⲑⲉⲗⲏⲗ ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ϩⲁⲛϩⲓⲏⲃ: ⲱ̀ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ ⲛⲉⲙ ⲡⲉϥⲇ̀ⲣⲓⲙⲟⲥ: ϫⲉ ⲁϥⲓ̀ ϣⲁⲣⲟⲕ ⲛ̀ϫⲉ ⲡⲓϩⲓⲏⲃ: ⲫⲏⲉⲧⲱ̀ⲗⲓ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
+"ar": "تهلل مثل الحملان أيها الأردن وبريته لأنه قد أتي اليك الحمل حامل خطية العالم."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁ̅ⲗ̅ ⲁ̅ⲗ̅ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ: ⲁϥϭⲓⲱⲙⲥ ϧⲉⲛ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ: ⲛⲁⲓ ⲛⲁⲛ ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲛⲁⲓ.",
+"ar": "الليلويا الليلويا يسوع المسيح ابن الله اعتمد في الأردن. ارحمنا كعظيم رحمتك."
+},
+{
+"role": "text",
+"es": "Santo, Santo, Santo…",
+"cop": "Ⲁⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ...",
+"ar": "قدوس قدوس قدوس..."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta del Salmo 150 (en la distribución)",
+"ar": "مرد مزمور ١٥٠ (أثناء التوزيع)"
+},
+"rows": [
+{
+"role": "text",
+"es": "Aleluya (4). Jesucristo Hijo de Dios, fue bautizado en el Jordán.",
+"cop": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ: ⲁϥϭⲓⲱⲙⲥ ϧⲉⲛ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ.",
+"ar": "يسوع المسيح ابن الله اعتمد في الاردن."
+}
+]
+}
+]
+}

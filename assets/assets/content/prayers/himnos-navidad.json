@@ -1,0 +1,404 @@
+{
+"id": "himnos-navidad",
+"service": "himnos",
+"sample": false,
+"title": {
+"es": "Himnos de la Navidad",
+"ar": "ألحان عيد الميلاد"
+},
+"sections": [
+{
+"title": {
+"es": "Versos de los platillos",
+"ar": "أرباع الناقوس"
+},
+"rows": [
+{
+"role": "text",
+"es": "El nacimiento virginal y las contracciones espirituales, la maravilla milagrosa, según las voces proféticas.",
+"cop": "Ⲡⲓϫⲓⲛⲙⲓⲥⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲓⲕⲟⲛ: ⲟⲩⲟϩ ⲛⲓⲛⲁⲕⲁϩⲓ ⲙ̀ⲡ̀ⲛⲉⲩⲙⲁⲧⲓⲕⲟⲛ: ⲟⲩϣ̀ⲫⲏⲣⲓ ⲙ̀ⲡⲁⲣⲁⲇⲟⲝⲟⲛ: ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲕⲟⲛ.",
+"ar": "الميلاد البتولى والطلقات الروحانية عجب عجيب. كالأخبار النبوية."
+},
+{
+"role": "text",
+"es": "Salve a Belén, la ciudad de los profetas, en la que nació Cristo, el segundo Adán.",
+"cop": "Ⲭⲉⲣⲉ Ⲃⲏⲑⲗⲉⲉⲙ: ⲧ̀ⲡⲟⲗⲓⲥ ⲛ̀ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ⲑⲏⲉ̀ⲧⲁⲩⲙⲉⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲛ̀ϧⲏⲧⲥ: ⲡⲓⲙⲁϩⲥ̀ⲛⲁⲩ ⲛ̀Ⲁⲇⲁⲙ.",
+"ar": "السلام لبيت لحم، مدينة الأنبياء، التى وُلِدَ فيها المسيحُ، آدم الثانى."
+}
+]
+},
+{
+"title": {
+"es": "Doxología",
+"ar": "الذكصولوجية"
+},
+"rows": [
+{
+"role": "text",
+"es": "En aquel tiempo, llenó nuestra boca de gozo y nuestra lengua de júbilo, porque nuestro Señor Jesucristo nació en Belén.",
+"cop": "Ⲧⲟⲧⲉ ⲣⲱⲛ ⲁϥⲙⲟϩ ⲛ̀ⲣⲁϣⲓ: ⲟⲩⲟϩ ⲡⲉⲛⲗⲁⲥ ϧⲉⲛ ⲟⲩⲑⲉⲗⲏⲗ: ϫⲉ Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲁⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ.",
+"ar": "حينئذ امتلأ فمنا فرحاً، ولساننا تهليلاً، لان ربنا يسوع المسيح، ولد في بيت لحم."
+},
+{
+"role": "text",
+"es": "Salve a la ciudad de nuestro Dios, ciudad de los vivos, lugar de los rectos, la cual es Jerusalén.",
+"cop": "Ⲭⲉⲣⲉ ϯⲃⲁⲕⲓ ⲙ̀Ⲡⲉⲛⲛⲟⲩϯ: ⲧ̀ⲡⲟⲗⲓⲥ ⲛ̀ⲧⲉ ⲛⲏⲉⲧⲟⲛϧ: ⲫ̀ⲙⲁⲛ̀ϣⲱⲡⲓ ⲛ̀ⲛⲓⲇⲓⲕⲉⲟⲥ: ⲉ̀ⲧⲉ ⲑⲁⲓ ⲧⲉ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ.",
+"ar": "السلام لمدينة إلهنا، مدينة الأحياء، مسكن الصديقين، التي هي أورشليم."
+},
+{
+"role": "text",
+"es": "Salve a ti Belén, ciudad de los profetas que predicaron el nacimiento de Emmanuel.",
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ Ⲃⲏⲉⲑⲗⲉⲉⲙ: ⲧ̀ⲡⲟⲗⲓⲥ ⲛ̀ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ⲛⲏⲉ̀ⲧⲁⲩⲉⲣⲡ̀ⲣⲟⲫⲏⲧⲉⲩⲓⲛ: ⲉⲑⲃⲉ ⲡ̀ϫⲓⲛⲙⲓⲥⲓ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ.",
+"ar": "السلام لكِ يابيت لحم، مدينة الأنبياء، الذين تنبأوا عن، ميلاد عمانوئيل."
+},
+{
+"role": "text",
+"es": "Hoy, la verdadera luz, brilla para nosotros de María la Virgen, la novia pura.",
+"cop": "Ⲁ ⲡⲓⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲁⲫ̀ⲙⲏⲓ: ⲁϥϣⲁⲓ ⲛⲁⲛ ϩⲱⲛ ⲙ̀ⲫⲟⲟⲩ: ϧⲉⲛ ϯⲡⲁⲣⲑⲉⲛⲟⲥ Ⲙⲁⲣⲓⲁⲙ: ϯϣⲉⲗⲉⲧ ⲛ̀ⲕⲁⲑⲁⲣⲟⲥ.",
+"ar": "اليوم أشرق لنا، نحن أيضاً النور الحقيقي، من مريم العذراء، العروس النقية."
+},
+{
+"role": "text",
+"es": "María, dio a luz a nuestro Salvador, bueno y amante de la humanidad, en Belén de Judea según las voces de los profetas.",
+"cop": "Ⲙⲁⲣⲓⲁ ⲁⲥⲙⲓⲥⲓ ⲙ̀Ⲡⲉⲛⲥⲱⲧⲏⲣ: ⲡⲓⲙⲁⲓⲣⲱⲙⲓ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ⲛ̀ⲧⲉ Ϯⲓⲟⲩⲇⲉⲁ̀: ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲛ̀ⲧⲉ ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ.",
+"ar": "مريم ولدت مخلصنا، محب البشر الصالح، في بيت لحم اليهودية، كأقوال الأنبياء."
+},
+{
+"role": "text",
+"es": "Isaías el profeta proclama con júbilo: ella da a luz a Emmanuel, nuestro Buen Salvador.",
+"cop": "Ⲏⲥⲁⲏ̀ⲁⲥ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ⲱϣ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲟⲩⲥ̀ⲙⲏ ⲛ̀ⲑⲉⲗⲏⲗ: ϫⲉ ⲉⲥⲉ̀ⲙⲓⲥⲓ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ: Ⲡⲉⲛⲥⲱⲧⲏⲣ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ.",
+"ar": "أشعياء النبي، يصرخ بصوت التهليل، قائلاً هي تلد عمانوئيل، مخلصنا الصالح."
+},
+{
+"role": "text",
+"es": "He aquí los cielos alegres, la tierra jubilosa, porque ella dio a luz a Emmanuel para nosotros, cristianos.",
+"cop": "Ⲓⲥ ⲛⲓⲫⲏⲟⲩⲓ ⲉⲩⲉ̀ⲟⲩⲛⲟϥ: ⲛⲉⲙ ⲡ̀ⲕⲁϩⲓ ⲑⲉⲗⲏⲗ: ϫⲉ ⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ: ⲁ̀ⲛⲟⲛ ϧⲁ ⲛⲓⲭ̀ⲣⲓⲥⲧⲓⲁⲛⲟⲥ.",
+"ar": "ها السموات تفرح، والأرض تتهلل، لأنها ولدت لنا عمانوئيل، نحن (معشر) المسيحيين."
+},
+{
+"role": "text",
+"es": "Por eso, nosotros ricos, de regalos perfectos, cantamos con fe y diciendo aleluya.",
+"cop": "Ⲉⲑⲃⲉ ⲫⲁⲓ ⲧⲉⲛⲟⲓ ⲛ̀ⲣⲁⲙⲁⲟ̀: ϧⲉⲛ ⲛⲓⲁ̀ⲅⲁⲑⲟⲛ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ϧⲉⲛ ⲟⲩⲛⲁϩϯ ⲧⲉⲛⲉⲣⲯⲁⲗⲓⲛ: ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ ϫⲉ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+"ar": "من أجل هذا نحن أغنياء، بالخيرات الكاملة، وبإيمان نرتل، قائلين الليلويا."
+},
+{
+"role": "text",
+"es": "Aleluya, aleluya, aleluya, aleluya. Jesucristo, hijo de Dios, nació en Belén.",
+"cop": "Ⲁⲗ̅ ⲁ̅ⲗ̅: ⲁ̅ⲗ̅ ⲁ̅ⲗ̅: Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ.",
+"ar": "الليلويا الليلويا، الليلويا الليلويا. يسوع المسيح ابن الله، وُلد في بيت لحم."
+},
+{
+"role": "text",
+"es": "A Él le es debida la Gloria, junto con Su Padre Bueno y el Espíritu Santo, ahora y para siempre.",
+"cop": "Ⲫⲁⲓ ⲉ̀ⲣⲉ ⲡⲓⲱ̀ⲟⲩ ⲉⲣⲡ̀ⲣⲉⲡⲓ ⲛⲁϥ: ⲛⲉⲙ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ⲓⲥϫⲉⲛ ϯⲛⲟⲩ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ.",
+"ar": "هذا الذي ينبغي له المجد، مع أبيه الصالح، والروح القدس، من الآن وإلى الأبد."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta del Salmo",
+"ar": "مرد المزمور"
+},
+"rows": [
+{
+"role": "text",
+"es": "Aleluya, aleluya, Jesucristo Hijo de Dios, nació de la Virgen en Belén de Judea, según las voces proféticas. Aleluya, aleluya.",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁ̅ⲗ̅: Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ: ⲁⲥⲙⲁⲥϥ ⲛ̀ϫⲉ ϯⲡⲁⲣⲑⲉⲛⲟⲥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ⲛ̀ⲧⲉ Ϯⲓⲟⲩⲇⲉⲁ ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲙ̀ⲡ̀ⲣⲟⲩⲫⲏⲧⲓⲕⲟⲛ: ⲁ̅ⲗ̅ ⲁ̅ⲗ̅.",
+"ar": "الليلويا الليلويا يسوع المسيح ابن الله ولدته العذراء في بيت لحم اليهودية كالأصوات النبوية. الليلويا الليلويا"
+}
+]
+},
+{
+"title": {
+"es": "Respuesta del Evangelio (en Prima)",
+"ar": "مرد الإنجيل (في باكر)"
+},
+"rows": [
+{
+"role": "text",
+"es": "El no Encarnado tomó cuerpo y el Logos se encarnó. El que no tiene principio, nació; y el Intemporal, se convirtió en Temporal.",
+"cop": "Ϫⲉ ⲡⲓⲁⲧⲥⲁⲣⲝ ⲁϥϭⲓⲥⲁⲣⲝ: ⲟⲩⲟϩ ⲡⲓⲗⲟⲅⲟⲥ ⲁϥϧ̀ⲑⲁⲓ: ⲡⲓⲁⲧⲁⲣⲭⲏ ⲁϥⲉⲣϩⲏⲧⲥ: ⲡⲓⲁⲧⲥⲏⲟⲩ ⲁϥϣⲱⲡⲓ ϧⲁ ⲟⲩⲭ̀ⲣⲟⲛⲟⲥ.",
+"ar": "لأن الغير متجسد تجسد، والكلمة تجسم. غير المبتدئ ابتدأ، وغير الزمني صار تحت الزمان."
+},
+{
+"role": "text",
+"es": "Aleluya (4), Jesucristo Hijo de Dios, nació en Belén.",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (4). Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ: ⲫⲏⲉ̀ⲧⲁⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ.",
+"ar": "الليلويا(4) يسوع المسيح ابن الله الذي ولد في بيت لحم."
+},
+{
+"role": "text",
+"es": "A Él le es debida la Gloria, junto con Su Padre Bueno y el Espíritu Santo, ahora y para siempre.",
+"cop": "Ⲫⲁⲓ ⲉ̀ⲣⲉ ⲡⲓⲱ̀ⲟⲩ ⲉⲣⲡ̀ⲣⲉⲡⲓ ⲛⲁϥ: ⲛⲉⲙ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ⲓⲥϫⲉⲛ ϯⲛⲟⲩ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ.",
+"ar": "هذا الذي ينبغي له المجد، مع أبيه الصالح، والروح القدس، من الآن وإلى الأبد."
+}
+]
+},
+{
+"title": {
+"es": "Final del servicio",
+"ar": "نهاية الخدمة"
+},
+"rows": [
+{
+"role": "text",
+"es": "¡Oh, Hijo de Dios!, quien naciste en Belén según las voces proféticas, ¡Sálvanos y ten piedad de nosotros! …",
+"cop": "Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩⲧ ⲫⲏⲉ̀ⲧⲁⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ: ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲏⲕⲟⲛ: ⲥⲱϯ...",
+"ar": "ابن الله الذي ولد في بيت لحم كالأخبار النبوية. خلصنا..."
+}
+]
+},
+{
+"title": {
+"es": "Hitenis (por las intercesiones) (antes de los apóstoles)",
+"ar": "الهيتينيات (قبل الرسل)"
+},
+"rows": [
+{
+"role": "text",
+"es": "Por las oraciones de los dos benditos/ ancianos/ José el Carpintero y santa Salomé. ¡Oh, Señor!, concédenos el perdón de nuestros pecados.",
+"cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲛⲓϧⲉⲗⲗⲟⲓ: ⲧ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ Ⲓⲱⲥⲏⲫ ⲡⲓϩⲁⲙϣⲉ ⲛⲉⲙ ⲑⲏⲉⲑⲟⲩⲁⲃ Ⲥⲁⲗⲱⲙⲓ: Ⲡϭⲟⲓⲥ...",
+"ar": "بصلوات الشيخين المباركين يوسف النجار والقديسة سالومي يارب..."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta de los Hechos",
+"ar": "مرد الإبركسيس"
+},
+"rows": [
+{
+"role": "text",
+"es": "Salve a Belén, la ciudad de los profetas, en la que nació Cristo, el segundo Adán.",
+"cop": "Ⲭⲉⲣⲉ Ⲃⲏⲑⲗⲉⲉⲙ: ⲧ̀ⲡⲟⲗⲓⲥ ⲛ̀ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ⲑⲏⲉⲧⲁⲩⲙⲉⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲛ̀ϧⲏⲧⲥ: ⲡⲓⲙⲁϩⲥ̀ⲛⲁⲩ ⲛ̀Ⲁⲇⲁⲙ.",
+"ar": "السلام لبيت لحم، مدينة الأنبياء، التي ولد فيها المسيح، آدم الثاني."
+}
+]
+},
+{
+"title": {
+"es": "«I Parthenos» (La Virgen)",
+"ar": "لحن إي بارثينوس",
+"cop": "Ⲏ Ⲡⲁⲣⲑⲉⲛⲟⲥ"
+},
+"rows": [
+{
+"role": "text",
+"es": "Hoy la Virgen da a luz a la Suprema Esencia y la tierra ofrece la cueva al Intocable.",
+"cop": "Ⲏ Ⲡⲁⲣⲑⲉⲛⲟⲥ ⲥⲏⲙⲉⲣⲟⲛ ⲧⲟⲛ ⲩ̀ⲡⲉⲣⲟⲩⲥⲓⲟⲛ ⲧⲓⲕⲧⲓ: ⲕⲉ ⲏ̀ⲅⲏ ⲧⲟ ⲥ̀ⲡⲏⲗⲉⲟⲛ ⲧⲱ ⲁⲡⲣⲟⲥⲓⲧⲱ ⲡ̀ⲣⲟⲥⲁⲅⲓ.",
+"ar": "اليوم البتول تلد الفائق الجوهر والأرض تقرب المغارة لغير المقترب اليه."
+},
+{
+"role": "text",
+"es": "Los ángeles glorifican con los pastores. Los Magos caminan con la estrella, porque nació un nuevo Niño para nosotros, Dios, El que existe antes de los siglos.",
+"cop": "Ⲁⲅⲅⲉⲗⲓ ⲙⲉⲧⲁ ⲡⲓⲙⲉⲛⲱⲛ ⲇⲟⲝⲟⲗⲟⲅⲟⲩⲥⲓ: ⲙⲁⲅⲓ ⲇⲉ ⲙⲉⲧⲁ ⲁⲥⲧⲉⲣⲟⲥ ⲟ̀ⲇⲓⲡⲟⲣⲟⲩⲥⲓ: ⲇⲓ ⲏ̀ⲙⲁⲥ ⲅⲁⲣ ⲉ̀ⲅⲉⲛⲛⲏⲑⲏ: ⲡⲉⲇⲓⲟⲛ ⲛⲉⲟⲛ: ⲟ̀ⲡ̀ⲣⲟⲉ̀ⲱ̀ⲛⲱⲛ Ⲑⲉⲟⲥ.",
+"ar": "الملائكة مع الرعاة يمجدون والمجوس مع الكوكب في الطريق سائرون لأن من أجلنا ولد صبيا جديدا الإله الذي قبل الدهور."
+}
+]
+},
+{
+"title": {
+"es": "«Pijinmisi» (La Natividad)",
+"ar": "لحن بي جين ميسي",
+"cop": "Ⲡⲓϫⲓⲛⲙⲓⲥⲓ"
+},
+"rows": [
+{
+"role": "text",
+"es": "El nacimiento virginal y las contracciones espirituales son una maravilla milagrosa, según las voces proféticas.",
+"cop": "Ⲡⲓϫⲓⲛⲙⲓⲥⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲓⲕⲟⲛ ⲟⲩⲟϩ ⲛⲓⲛⲁⲕϩⲓ ⲙ̀ⲡ̀ⲛⲉⲩⲙⲁⲧⲓⲕⲟⲛ ⲟⲩϣ̀ⲫⲏⲣⲓ ⲙ̀ⲡⲁⲣⲁⲇⲟⲝⲟⲛ ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲓⲕⲟⲛ.",
+"ar": "الميلاد البتولي والطلقات الروحانية عجب عجيب كالأخبار النبوية."
+}
+]
+},
+{
+"title": {
+"es": "«Apenchois» (Nuestro Señor)",
+"ar": "لحن أبين شويس",
+"cop": "Ⲁ Ⲡⲉⲛϭⲟⲓⲥ"
+},
+"rows": [
+{
+"role": "text",
+"es": "¡Oh, Nuestro Señor Jesucristo!,/ a quien la Virgen dio a luz/ en Belén de Judea,/ según las voces proféticas.",
+"cop": "Ⲁ Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲫⲏⲉ̀ⲧⲁⲥⲙⲁⲥϥ ⲛ̀ϫⲉ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ⲛ̀ⲧⲉ Ϯⲓⲟⲩⲇⲉⲁ̀: ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲓⲕⲟⲛ.",
+"ar": "ياربنا يسوع المسيح الذي ولدته العذراء في بيت لحم اليهودية كالأصوات النبوية."
+},
+{
+"role": "text",
+"es": "Los querubines, los serafines, los ángeles, los arcángeles, los principados, las autoridades, los tronos, las dominaciones y las potestades.",
+"cop": "Ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ ⲛⲉⲙ ⲛⲓⲥⲉⲣⲁⲫⲓⲙ: ⲛⲓⲁⲅⲅⲉⲗⲟⲥ ⲛⲉⲙ ⲛⲓⲁⲣⲭⲓⲁⲅⲅⲉⲗⲟⲥ: ⲛⲓⲥⲧⲣⲁⲧⲓⲁ ⲛⲉⲙ ⲛⲓⲉⲝⲟⲩⲥⲓⲁ ⲛⲓⲑ̀ⲣⲟⲛⲟⲥ ⲛⲓⲙⲉⲧϭⲟⲓⲥ ⲛⲓϫⲟⲙ.",
+"ar": "الشيروبيم والسيرافيم الملائكة ورؤساء الملائكة والعساكر والسلاطين والكراسي والربوبيات و القوات."
+},
+{
+"role": "text",
+"es": "Proclaman diciendo: “¡Gloria a Dios en las alturas,/ y en la tierra paz,/ a los hombres/ de buena voluntad!”.",
+"cop": "Ⲉⲩⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲟⲩⲱ̀ⲟⲩ ⲙ̀Ⲫⲛⲟⲩϯ ϧⲉⲛ ⲛⲏⲉⲧϭⲟⲥⲓ: ⲛⲉⲙ ⲟⲩϩⲓⲣⲏⲛⲏ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ: ⲛⲉⲙ ⲟⲩϯⲙⲁϯ ϧⲉⲛ ⲛⲓⲣⲱⲙⲓ.",
+"ar": "صارخين قائلين المجد لله في الأعالي وعلي الأرض السلام وفي الناس المسرة."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta del Evangelio (en la Liturgia)",
+"ar": "مرد الإنجيل (في القداس)"
+},
+"rows": [
+{
+"role": "text",
+"es": "Una estrella brilló en Oriente y los Magos la siguieron, hasta que entraron en Belén, y se postraron ante el Rey de los siglos.",
+"cop": "Ⲟⲩⲥⲓⲟⲩ ⲁϥϣⲁⲓ ϧⲉⲛ ⲛⲓⲙⲁⲛ̀ϣⲁⲓ: ⲁ̀ ⲛⲓⲙⲁⲅⲟⲥ ⲙⲟϣⲓ ⲛ̀ⲥⲱϥ: ϣⲁⲛ̀ⲧⲉϥⲉ̀ⲛⲟⲩ ⲉ̀ Ⲃⲏⲑⲗⲉⲉⲙ: ⲁⲩⲟⲩⲱϣⲧ ⲙ̀ⲡ̀ⲟⲩⲣⲟ ⲛ̀ⲛⲓⲉ̀ⲱⲛ.",
+"ar": "نجم أشرق في المشارق والمجوس تبعوه حتي أدخلهم بيت لحم وسجدوا لملك الدهور."
+},
+{
+"role": "text",
+"es": "Aleluya (4), Jesucristo Hijo de Dios, nació en Belén.",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (4) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ: ⲫⲏⲉ̀ⲧⲁⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ.",
+"ar": "الليلويا (4) يسوع المسيح ابن الله الذي ولد في بيت لحم."
+},
+{
+"role": "text",
+"es": "A Él le es debida la Gloria, junto con su Padre Bueno y el Espíritu Santo, ahora y para siempre.",
+"cop": "Ⲫⲁⲓ ⲉ̀ⲣⲉ ⲡⲓⲱ̀ⲟⲩ ⲉⲣⲡ̀ⲣⲉⲡⲓ ⲛⲁϥ: ⲛⲉⲙ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ⲓⲥϫⲉⲛ ϯⲛⲟⲩ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ.",
+"ar": "هذا الذي ينبغي له المجد مع أبيه الصالح والروح القدس الآن وكل أوان."
+}
+]
+},
+{
+"title": {
+"es": "Aspasmós Adam",
+"ar": "الأسبسمس الآدام"
+},
+"rows": [
+{
+"role": "text",
+"es": "",
+"cop": "Ⲡⲓϩⲓⲏⲃ ⲙ̀ⲙⲏⲓ: ⲛ̀ⲧⲉ Ⲫⲛⲟⲩϯ Ⲫⲓⲱⲧ: ⲁ̀ⲣⲓⲟⲩⲛⲁⲓ ⲛⲉⲙⲁⲛ: ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ.",
+"ar": "ايها الحمل الحقيقي الذي لله الآب اصنع معنا رحمة في ملكوتك."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲣⲱϥ ⲅⲁⲣ ⲙ̀Ⲡⲉⲕⲓⲱⲧ ⲉⲧⲟⲓ ⲙ̀ⲙⲉⲑⲣⲉ ϧⲁⲣⲟⲕ ϫⲉ ⲛ̀ⲑⲟⲕ ⲡⲉ ⲡⲁϣⲏⲣⲓ ⲁ̀ⲛⲟⲕ ⲁⲓϫ̀ⲫⲟⲕ ⲙ̀ⲫⲟⲟⲩ.",
+"ar": "لأن فم أبيك يشهد لك أنك هو ابن العلي وأنا اليوم ولدتك."
+}
+]
+},
+{
+"title": {
+"es": "Otro Aspasmós Adam",
+"ar": "أسبسمس آدام آخر"
+},
+"rows": [
+{
+"role": "text",
+"es": "",
+"cop": "Ϫⲉ ⲁⲩⲙⲓⲥⲓ ⲛⲁⲛ ⲛ̀ⲟⲩⲁ̀ⲗⲟⲩ: ⲁⲩϯ ⲛⲁⲛ ⲛ̀ⲟⲩϣⲏⲣⲓ: ⲫⲏⲉⲧ ⲉ̀ⲣⲉⲧⲉϥⲁⲣⲭⲏ: ⲭⲏ ϩⲓϫⲉⲛ ⲧⲉϥⲛⲁϩⲃⲓ.",
+"ar": "انه ولد لنا ولد واعطينا ابنا الذي رئاسته علي منكبيه."
+},
+{
+"role": "text",
+"es": "",
+"cop": "Ⲫⲛⲟⲩϯ ⲫⲏⲉⲧϫⲟⲣ: ⲛ̀ⲉⲝⲟⲩⲥⲓⲁⲥⲧⲏⲥ: ⲟⲩⲟϩ ⲡⲓⲁⲅⲅⲉⲗⲟⲥ ⲛ̀ⲧⲉ ⲡⲓⲛⲓϣϯ ⲛ̀ⲥⲟϭⲛⲓ.",
+"ar": "الإله القوي المتسلط وملاك المشورة العظمي."
+}
+]
+},
+{
+"title": {
+"es": "Tercer Aspasmós Adam",
+"ar": "أسبسمس آدام ثالث"
+},
+"rows": [
+{
+"role": "text",
+"es": "",
+"cop": "Ⲭⲉⲣⲉ ϯⲫⲉ ⲙ̀ⲃⲉⲣⲓ: ⲉⲧⲁϥϣⲁⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ ⲛ̀ϧⲏⲧⲥ: ⲛ̀ϫⲉ ⲡⲓⲣⲏ ⲛ̀ⲧⲉ ϯⲇⲓⲕⲉⲟ̀ⲥⲩⲛⲏ: Ⲡϭⲟⲓⲥ ⲛ̀ⲧⲉ ϯⲕ̀ⲧⲏⲥⲓⲥ ⲧⲏⲣⲥ.",
+"ar": "السلام للسماء الجديدة، التي أشرق منها، شمس البر، رب جميع البَرِية."
+}
+]
+},
+{
+"title": {
+"es": "Cuarto Aspasmós Adam",
+"ar": "أسبسمس آدام رابع"
+},
+"rows": [
+{
+"role": "text",
+"es": "Salve a Belén, la ciudad de los profetas, en la que nació Cristo, el segundo Adán.",
+"cop": "Ⲭⲉⲣⲉ Ⲃⲏⲑⲗⲉⲉⲙ: ⲧ̀ⲡⲟⲗⲓⲥ ⲛ̀ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ⲑⲏⲉ̀ⲧⲁⲩⲙⲉⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲛ̀ϧⲏⲧⲥ: ⲡⲓⲙⲁϩⲥ̀ⲛⲁⲩ ⲛ̀Ⲁⲇⲁⲙ.",
+"ar": "السلام لبيت لحم مدينة الأنبياء التي ولد فيها المسيح آدم الثاني."
+}
+]
+},
+{
+"title": {
+"es": "Aspasmós Batos",
+"ar": "الأسبسمس الواطس"
+},
+"rows": [
+{
+"role": "text",
+"es": "",
+"cop": "Ⲡⲓⲙⲓⲥⲓ ⲉ̀ⲃⲟⲗ ϧⲉⲛ Ⲫⲓⲱⲧ: ϧⲁϫⲱⲟⲩ ⲛ̀ⲛⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ: ⲁⲥⲙⲁⲥϥ ⲛ̀ϫⲉ ϯⲟⲩⲣⲱ: ⲉⲥⲧⲟⲃ ⲛ̀ϫⲉ ⲧⲉⲥⲡⲁⲣⲑⲉⲛⲓⲁ.",
+"ar": "المولود من الاب، قبل كل الدهور، ولدته الملكة، وبتوليتها مختومة."
+},
+{
+"role": "text",
+"es": "Aleluya, aleluya, Jesucristo hijo de Dios, la Virgen María le dio a luz en Belén de Judea, según las voces proféticas.",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁ̅ⲗ̅ ⲁ̅ⲗ̅ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ: ⲁⲥⲙⲁⲥϥ ⲛ̀ϫⲉ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ⲛ̀ⲧⲉ Ϯⲓⲟⲩⲇⲉⲁ ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲓⲕⲟⲛ.",
+"ar": "الليلويا الليلويا الليلويا يسوع المسيح ابن الله ولدته العذراء في بيت لحم كالأصوات النبوية."
+},
+{
+"role": "text",
+"es": "Santo, Santo, Santo…",
+"cop": "Ⲁⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ...",
+"ar": "قدوس قدوس قدوس..."
+}
+]
+},
+{
+"title": {
+"es": "Otro Aspasmós Batos",
+"ar": "أسبسمس واطس آخر"
+},
+"rows": [
+{
+"role": "text",
+"es": "",
+"cop": "Ⲁⲩⲓ̀ⲛⲓ ⲛⲁϥ ⲛ̀ϩⲁⲛⲇⲱⲣⲟⲛ: ⲟⲩⲛⲟⲩⲃ ⲛⲉⲙ ⲟⲩⲗⲓⲃⲁⲛⲟⲥ ⲛⲉⲙ ⲟⲩϣⲁⲗ ⲉⲩⲉⲣϩⲩⲙⲛⲟⲥ ⲛⲉⲙ ⲡ̀ⲥⲉⲡⲓ ⲉⲩⲟⲩⲱϣⲧ ⲙ̀ⲙⲟϥ.",
+"ar": "قدموا له هدايا ذهبا ولبانا ومرا مسبحين مع البقية ساجدين له."
+},
+{
+"role": "text",
+"es": "Aleluya, aleluya, Jesucristo hijo de Dios…",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ...",
+"ar": "الليلويا الليلويا الليلويا يسوع المسيح ابن الله..."
+},
+{
+"role": "text",
+"es": "Santo, Santo, Santo…",
+"cop": "Ⲁⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ...",
+"ar": "قدوس قدوس قدوس..."
+}
+]
+},
+{
+"title": {
+"es": "Respuesta del Salmo 150 (en la distribución)",
+"ar": "مرد مزمور ١٥٠ (أثناء التوزيع)"
+},
+"rows": [
+{
+"role": "text",
+"es": "Aleluya (4), Jesucristo, Hijo de Dios, nació en Belén.",
+"cop": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ: ⲁⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ.",
+"ar": "يسوع المسيح ابن الله ولد في بيت لحم."
+}
+]
+}
+]
+}
