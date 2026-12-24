@@ -4766,19 +4766,19 @@
 },
 {
 "role": "text",
-"es": "",
+"es": "Gloria a nuestro Dios. Santo, Santo, Santo. Un capítulo del Evangelio según San Lucas el Evangelista (2:29-32). Que su bendición esté con nosotros. Amén.",
 "cop": "",
 "ar": "قدوس قدوس قدوس فصل من الانجيل بحسب لوقا (٢:٢٩-٣٢) البشير بركاته تكون معنا آمين."
 },
 {
 "role": "text",
-"es": "",
+"es": "«Ahora, Señor, según tu promesa, puedes dejar a tu siervo irse en paz. Porque mis ojos han visto a tu Salvador, a quien has presentado ante todos los pueblos: luz para alumbrar a las naciones y gloria de tu pueblo Israel».",
 "cop": "",
 "ar": "الآن يا سيد تطلق عبدك بسلام كقولك. لأن عينيّ قد أبصرتا خلاصك الذي أعددته قدام جميع الشعوب. نورًا تجلى للأمم ومجدًا لشعبك إسرائيل."
 },
 {
 "role": "text",
-"es": "",
+"es": "Gloria a Dios para siempre.",
 "cop": "",
 "ar": "والمجد للـه دائماً"
 }
@@ -5876,6 +5876,13 @@
 "cop": "Ⲛⲁϩⲙⲉⲛ ⲉ̀ⲃⲟⲗ ϩⲁ ⲟⲩϩ̀ⲃⲱⲛ",
 "ar": "نجنا من الغلاء",
 "car": "ناهمين إيڤول ها أُو إهفون"
+},
+{
+"role": "text",
+"es": "Líbranos de la pandemia",
+"cop": "Ⲛⲁϩⲙⲉⲛ ⲉ̀ⲃⲟⲗ ϩⲁ ⲟⲩⲙⲟⲩ",
+"ar": "نجنا من الوباء",
+"car": ""
 },
 {
 "role": "text",
