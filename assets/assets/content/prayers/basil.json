@@ -1767,6 +1767,200 @@
 },
 {
 "title": {
+"es": "Respuestas de los Hechos según la ocasión",
+"ar": "مردات الإبركسيس في المناسبات"
+},
+"rows": [
+{
+"role": "note",
+"es": "Nayruz (Año Nuevo copto)",
+"cop": "",
+"ar": "النيروز"
+},
+{
+"role": "text",
+"es": "Bendice, ¡oh, Señor! las primicias/ del año, los ríos, los manantiales,/ los cultivos y los frutos con tu bondad.",
+"cop": "Ⲥⲙⲟⲩ ⲉ̀ⲡⲓⲭ̀ⲗⲟⲙ ⲛ̀ⲧⲉ ϯⲣⲟⲙⲡⲓ: ϩⲓⲧⲉⲛ ⲧⲉⲕⲙⲉⲧⲭ̀ⲣⲏⲥⲧⲟⲥ Ⲡϭⲟⲓⲥ: ⲛⲓⲓⲁⲣⲱⲟⲩ ⲛⲉⲙ ⲛⲓⲙⲟⲩⲙⲓ: ⲛⲉⲙ ⲛⲓⲥⲓϯ ⲛⲉⲙ ⲛⲓⲕⲁⲣⲡⲟⲥ.",
+"ar": "بارك اكليل السنة بصلاحك يارب. الأنهار والينابيع والزروع والأثمار."
+},
+{
+"role": "note",
+"es": "Fiesta de la Cruz",
+"cop": "",
+"ar": "عيد الصليب"
+},
+{
+"role": "text",
+"es": "¡Salve, a la Cruz en la que mi Señor/ fue crucificado/ para salvarnos/ de nuestros pecados!",
+"cop": "Ⲭⲉⲣⲉ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲫⲏⲉ̀ⲧⲁⲩⲉϣ Ⲡⲁϭⲟⲓⲥ ⲉ̀ⲣⲟϥ: ϣⲁ ⲛ̀ⲧⲉϥⲥⲱϯ ⲙ̀ⲙⲟⲛ: ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲛⲉⲛⲛⲟⲃⲓ.",
+"ar": "السلام للصليب، الذي صلب ربي عليه، حتى خلصنا، من خطايانا."
+},
+{
+"role": "note",
+"es": "Kiahk (primer y tercer domingo)",
+"cop": "",
+"ar": "كيهك (الأحد الأول والثالث)"
+},
+{
+"role": "text",
+"es": "Salve a ti María, la paloma buena, que dio a luz para nosotros, Dios, el Verbo.",
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ: ϯϭⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ: ⲑⲏⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ: ⲙ̀Ⲫⲛⲟⲩϯ ⲡⲓⲗⲟⲅⲟⲥ.",
+"ar": "السلام لك يا مريم، الحمامة الحسنة، التي ولدت لنا، الله الكلمة."
+},
+{
+"role": "text",
+"es": "Salve a Gabriel, el gran arcángel, salve a quien anunció a la Virgen María.",
+"cop": "Ⲭⲉⲣⲉ Ⲅⲁⲃⲣⲓⲏⲗ: ⲡⲓⲛⲓϣϯ ⲛ̀ⲁⲣⲭⲓⲁⲅⲅⲉⲗⲟⲥ: ⲭⲉⲣⲉ ⲫⲏⲉ̀ⲧⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲙ̀Ⲙⲁⲣⲓⲁ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+"ar": "السلام لغبريال رئيس الملائكة العظيم. السلام للذي بشر مريم العذراء."
+},
+{
+"role": "note",
+"es": "Kiahk (segundo domingo)",
+"cop": "",
+"ar": "كيهك (الأحد الثاني)"
+},
+{
+"role": "text",
+"es": "Salve a ti María, la paloma buena, que dio a luz para nosotros, Dios, el Verbo.",
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ: ϯϭⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ: ⲑⲏⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ: ⲙ̀Ⲫⲛⲟⲩϯ ⲡⲓⲗⲟⲅⲟⲥ.",
+"ar": "السلام لك يا مريم الحمامة الحسنة التي ولدت لنا الله الكلمة."
+},
+{
+"role": "text",
+"es": "Salve a Gabriel, el anunciador, el grande entre los ángeles y las santas órdenes exaltadas, portador de la espada ardiente.",
+"cop": "Ⲭⲉⲣⲉ Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓϥⲁⲓϣⲉⲛⲛⲟⲩϥⲓ: ⲡⲓⲛⲓϣϯ ϧⲉⲛ ⲛⲓⲁⲅⲅⲉⲗⲟⲥ: ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲉⲧϭⲟⲥⲓ: ⲉⲧϥⲁⲓϧⲁ ⲧ̀ⲥⲏϥⲓ ⲛ̀ϣⲁϩ ⲛ̀ⲭ̀ⲣⲱⲙ.",
+"ar": "السلام لغبريال المبشر العظيم في الملائكة والطغمات المقدسة العلوية حامل السيف الملتهب ناراً."
+},
+{
+"role": "note",
+"es": "Kiahk (cuarto domingo)",
+"cop": "",
+"ar": "كيهك (الأحد الرابع)"
+},
+{
+"role": "text",
+"es": "Salve a ti, María, paz santa; salve a ti, María, Madre del Santísimo.",
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ̀: ϧⲉⲛ ⲟⲩⲭⲉⲣⲉ ⲉϥⲟⲩⲁⲃ: ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ̀: ⲑ̀ⲙⲁⲩ ⲙ̀ⲫⲏⲉⲑⲟⲩⲁⲃ.",
+"ar": "السلام لك يا مريم، سلاما مقدساً. السلام لك يا مريم، أم القدوس."
+},
+{
+"role": "text",
+"es": "Salve a Gabriel, el anunciador, el grande entre los ángeles y las santas órdenes exaltadas, portador de la espada ardiente.",
+"cop": "Ⲭⲉⲣⲉ Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓϥⲁⲓϣⲉⲛⲛⲟⲩϥⲓ: ⲡⲓⲛⲓϣϯ ϧⲉⲛ ⲛⲓⲁⲅⲅⲉⲗⲟⲥ: ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲉⲧϭⲟⲥⲓ: ⲉⲧϥⲁⲓϧⲁ ⲧ̀ⲥⲏϥⲓ ⲛ̀ϣⲁϩ ⲛ̀ⲭ̀ⲣⲱⲙ.\nⲠⲁϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: Ⲡⲓⲙⲓⲥⲓ ⲉ̀ⲃⲟⲗ ϧⲉⲛ Ⲫ̀ⲓⲱⲧ: ϧⲁϫⲱⲟⲩ ⲛ̀ⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ: ⲛⲁⲓ ⲛⲁⲛ ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲛⲁⲓ.\nⲚⲓⲭⲉⲣⲟⲃⲓⲙ ⲥⲉⲟⲩⲱϣⲧ ⲙ̀ⲙⲟϥ: Ⲛⲓⲥⲉⲣⲁⲫⲓⲙ ⲥⲉϯⲱ̀ⲟⲩ ⲛⲁϥ: ⲉⲩⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲭ̀ⲟⲩⲁⲃ ⲟⲩⲟϩ ⲭ̀ⲟⲩⲁⲃ.\nⲬ̀ⲟⲩⲁⲃ Ⲡ̀ϭⲟⲓⲥ ϧⲉⲛ ⲛⲓⲁ̀ⲛⲁ ⲛ̀ϣⲟ: ⲕ̀ⲧⲁⲓⲏⲟⲩⲧ ϧⲉⲛ ⲛⲓⲁ̀ⲛⲁ ⲛ̀ⲑ̀ⲃⲁ:\nⲛ̀ⲑⲟⲕ ⲟⲩⲥ̀ⲑⲟⲓⲛⲟⲩϥⲓ ⲡⲉ Ⲡⲁⲥⲱⲧⲏⲣ: ϫⲉ ⲁⲕⲓ̀ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+"ar": "السلام لغبريال المبشر، العظيم في الملائكة، والطغمات المقدسة العلوية، حامل السيف الملتهب ناراً.\nمحيَّر شهر كيهك\nيا ربي يسوع المسيح، المولود من الآب، قبل كل الدهور، إرحمنا كعظيم رحمتك.\nالشاروبيم يسجدون له، السيرافيم يمجدونه، صارخين قائلين: \"قدوس قدوس قدوس رب الألوف، مكرم بالربوات،\nأنت بخور يا مخلصي، لأنك أتيت وخلصتنا.\""
+},
+{
+"role": "note",
+"es": "Navidad",
+"cop": "",
+"ar": "الميلاد"
+},
+{
+"role": "text",
+"es": "Salve a Belén, la ciudad de los profetas, en la que nació Cristo, el segundo Adán.",
+"cop": "Ⲭⲉⲣⲉ Ⲃⲏⲑⲗⲉⲉⲙ: ⲧ̀ⲡⲟⲗⲓⲥ ⲛ̀ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ⲑⲏⲉⲧⲁⲩⲙⲉⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲛ̀ϧⲏⲧⲥ: ⲡⲓⲙⲁϩⲥ̀ⲛⲁⲩ ⲛ̀Ⲁⲇⲁⲙ.",
+"ar": "السلام لبيت لحم، مدينة الأنبياء، التي ولد فيها المسيح، آدم الثاني."
+},
+{
+"role": "note",
+"es": "Epifanía",
+"cop": "",
+"ar": "الغطاس"
+},
+{
+"role": "text",
+"es": "Éste es mi Hijo amado, en quien me complazco que hizo mi voluntad. Escuchadlo, porque Él es el vivificante.",
+"cop": "Ϫⲉ ⲫⲁⲓ ⲡⲉ ⲡⲁϣⲏⲣⲓ ⲡⲁⲙⲉⲛⲣⲓⲧ: ⲉ̀ⲧⲁ ⲧⲁⲯⲩⲭⲏ ϯⲙⲁϯ ⲛ̀ϧⲏⲧϥ: ⲁϥⲉⲣⲡⲁⲟⲩⲱϣ ⲥⲱⲧⲉⲙ ⲛ̀ⲥⲱϥ: ϫⲉ ⲛ̀ⲑⲱϥ ⲡⲉ ⲡⲓⲣⲉϥⲧⲁⲛϧⲟ.",
+"ar": "هذا هو ابني الحبيب الذي به سرت نفسي وصنع مشيئتي اسمعوا له لأنه هو المحيي."
+},
+{
+"role": "note",
+"es": "Gran Cuaresma (días de la Cuaresma)",
+"cop": "",
+"ar": "الصوم الكبير (في أيام الصوم)"
+},
+{
+"role": "text",
+"es": "Dios levanta alto los pecados del pueblo por medio del holocausto y el olor de incienso.",
+"cop": "Ϣⲁⲣⲉ Ⲫⲛⲟⲩϯ ⲱ̀ⲗⲓ: ⲙ̀ⲙⲁⲩ ⲛ̀ⲛⲓⲛⲟⲃⲓ ⲛ̀ⲧⲉ ⲡⲓⲗⲁⲟⲥ: ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲡⲓϭ̀ⲗⲓⲗ: ⲛⲉⲙ ⲡⲓⲥ̀ⲑⲟⲓ ⲛ̀ⲧⲉ ⲡⲓⲥ̀ⲑⲟⲛⲟⲩϥⲓ.",
+"ar": "يرفع الله هناك خطايا الشعب من قِبل المحرقات ورائحة البخور."
+},
+{
+"role": "text",
+"es": "En verdad bendito eres Tú junto con tu Padre bueno y el Espíritu Santo, porque viniste y nos salvaste.",
+"cop": "Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ϫⲉ ⲁⲕⲓ̀ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+"ar": "مُباركٌ أنت بالحقيقة مع أبيكَ الصالح والروح القدس لأنك أتيتَ وخلصتنا."
+},
+{
+"role": "note",
+"es": "Gran Cuaresma (sábados y domingos)",
+"cop": "",
+"ar": "الصوم الكبير (في السبوت والآحاد)"
+},
+{
+"role": "text",
+"es": "Acuérdate de mí, mi señor. Acuérdate de mí, mi dios. Acuérdate de mí, mi rey cuando vengas en tu Reino.",
+"cop": "Ⲁⲣⲓⲡⲁⲩⲙⲉⲩⲓ̀ ⲱ̀ Ⲡⲁϭⲟⲓⲥ: ⲁ̀ⲣⲓⲡⲁⲙⲉⲩⲓ̀ ⲱ̀ Ⲡⲁⲛⲟⲩϯ: ⲁ̀ⲣⲓⲡⲁⲙⲉⲩⲓ̀ ⲱ̀ Ⲡⲁⲟⲩⲣⲟ: ⲁⲕϣⲁⲛⲓ̀ ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ.",
+"ar": "أذكرني يا رب، أذكرني يا إلهي، أذكرني يا ملكي، متى جئت في ملكوتك."
+},
+{
+"role": "text",
+"es": "En verdad bendito eres Tú junto con tu Padre bueno y el Espíritu Santo, porque viniste y nos salvaste.",
+"cop": "Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ϫⲉ ⲁⲕⲓ̀ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+"ar": "مُباركٌ أنت بالحقيقة مع أبيكَ الصالح والروح القدس لأنك أتيتَ وخلصتنا."
+},
+{
+"role": "note",
+"es": "Resurrección",
+"cop": "",
+"ar": "القيامة"
+},
+{
+"role": "text",
+"es": "Salve a su resurrección, cuando resucitó de entre los muertos, nos salvó de nuestros pecados.",
+"cop": "Ⲭⲉⲣⲉ ⲧⲉϥⲁ̀ⲛⲁⲥⲧⲁⲥⲓⲥ: ⲉ̀ⲧⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ: ϣⲁ ⲛ̀ⲧⲉϥⲥⲱϯ ⲙ̀ⲙⲟⲛ: ⲉ̀ⲃⲟⲗϧⲉⲛ ⲛⲉⲛⲛⲟⲃⲓ.",
+"ar": "السلام لقيامته، لما قام من بين الأموات، حتي خلصنا، من خطايانا."
+},
+{
+"role": "note",
+"es": "Ascensión",
+"cop": "",
+"ar": "الصعود"
+},
+{
+"role": "text",
+"es": "¡Salve a su Ascensión! Cuando ascendió a los cielos, con gloria y dignidad, se sentó a la derecha de su Padre.",
+"cop": "Ⲭⲉⲣⲉ ⲧⲉϥⲁ̀ⲛⲁⲥⲧⲁⲥⲓⲥ: ⲉ̀ⲧⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ: ⲟⲩⲟϩ ⲁϥϣⲉⲛⲁϥ ⲉ̀ⲡ̀ϣⲱⲓ ⲉ̀ⲛⲓⲫⲏⲟⲩⲓ: ⲁϥϩⲉⲙⲥⲓ ⲥⲁⲟⲩⲓⲛⲁⲙ ⲙ̀Ⲡⲉϥⲓⲱⲧ.",
+"ar": "السلام لصعوده لما صعد إلي السموات بمجد وكرامة وجلس عن يمين أبيه."
+},
+{
+"role": "note",
+"es": "Pentecostés",
+"cop": "",
+"ar": "العنصرة"
+},
+{
+"role": "text",
+"es": "¡Salve a su Ascensión! Cuando ascendió a los cielos, nos envió al Paráclito, el Espíritu de la verdad.",
+"cop": "Ⲭⲉⲣⲉ ⲧⲉϥⲁ̀ⲛⲁⲗⲩⲙⲯⲓⲥ: ⲉ̀ⲧⲁϥϣⲉⲛⲁϥ ⲉ̀ⲡ̀ϣⲱⲓ ⲉ̀ⲛⲓⲫⲏⲟⲩⲓ: ⲁϥⲟⲩⲱⲣⲡ ⲛⲁⲛ ⲙ̀ⲡⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲛ̀ⲧⲉ ϯⲙⲉⲑⲙⲏⲓ.",
+"ar": "السلام لصعوده لما صعد إلي السموات وارسل لنا البارقليط، روح الحق."
+},
+{
+"role": "note",
+"es": "Ayuno de los Apóstoles",
+"cop": "",
+"ar": "صوم الرسل"
+},
+{
+"role": "text",
+"es": "Salve a mis señores los padres apóstoles. Salve a los discípulos de nuestro Señor Jesucristo.",
+"cop": "Ⲭⲉⲣⲉ ⲛⲁϭⲟⲓⲥ ⲛ̀ⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ: ⲭⲉⲣⲉ ⲛⲓⲙⲁⲑⲏⲧⲏⲥ ⲛ̀ⲧⲉ Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+"ar": "السلام لسادتي الآباء الرسل، السلام لتلاميذ ربنا يسوع المسيح."
+}
+]
+},
+{
+"title": {
 "es": "LOS HECHOS",
 "ar": "الابركسيس"
 },
